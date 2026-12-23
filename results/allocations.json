@@ -1,0 +1,52 @@
+{
+ "fedit_alloc10": {
+  "en-US": 10,
+  "de-DE": 20,
+  "zh-CN": 5,
+  "id-ID": 18,
+  "th-TH": 18,
+  "sw-KE": 29,
+  "cy-GB": 30,
+  "am-ET": 30
+ },
+ "fedit_alloc14": {
+  "en-US": 20,
+  "de-DE": 25,
+  "zh-CN": 20,
+  "id-ID": 23,
+  "th-TH": 23,
+  "sw-KE": 36,
+  "cy-GB": 38,
+  "am-ET": 39
+ },
+ "fedit_alloc175": {
+  "en-US": 20,
+  "de-DE": 33,
+  "zh-CN": 20,
+  "id-ID": 30,
+  "th-TH": 31,
+  "sw-KE": 47,
+  "cy-GB": 49,
+  "am-ET": 50
+ },
+ "fedit_lin14": {
+  "en-US": 20,
+  "de-DE": 20,
+  "zh-CN": 20,
+  "id-ID": 20,
+  "th-TH": 20,
+  "sw-KE": 38,
+  "cy-GB": 42,
+  "am-ET": 44
+ },
+ "fedit_lin175": {
+  "en-US": 20,
+  "de-DE": 26,
+  "zh-CN": 20,
+  "id-ID": 21,
+  "th-TH": 22,
+  "sw-KE": 53,
+  "cy-GB": 58,
+  "am-ET": 60
+ }
+}
