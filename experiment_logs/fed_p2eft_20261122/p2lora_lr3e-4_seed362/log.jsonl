@@ -1,0 +1,17 @@
+{"p2_event": "features", "dim": 394, "seconds": 328.8654396533966}
+{"p2_client": 0, "locale": "en-US", "steps": 360, "dev": 0.640625, "test": 0.709, "kept_modules": 56}
+{"p2_client": 1, "locale": "en-US", "steps": 360, "dev": 0.671875, "test": 0.712, "kept_modules": 56}
+{"p2_client": 2, "locale": "de-DE", "steps": 360, "dev": 0.59375, "test": 0.654, "kept_modules": 56}
+{"p2_client": 3, "locale": "de-DE", "steps": 360, "dev": 0.59375, "test": 0.651, "kept_modules": 56}
+{"p2_client": 4, "locale": "zh-CN", "steps": 360, "dev": 0.578125, "test": 0.613, "kept_modules": 56}
+{"p2_client": 5, "locale": "zh-CN", "steps": 360, "dev": 0.546875, "test": 0.612, "kept_modules": 56}
+{"p2_client": 6, "locale": "id-ID", "steps": 360, "dev": 0.5625, "test": 0.642, "kept_modules": 56}
+{"p2_client": 7, "locale": "id-ID", "steps": 360, "dev": 0.515625, "test": 0.638, "kept_modules": 56}
+{"p2_client": 8, "locale": "th-TH", "steps": 360, "dev": 0.671875, "test": 0.674, "kept_modules": 56}
+{"p2_client": 9, "locale": "th-TH", "steps": 360, "dev": 0.671875, "test": 0.675, "kept_modules": 56}
+{"p2_client": 10, "locale": "sw-KE", "steps": 360, "dev": 0.328125, "test": 0.38, "kept_modules": 56}
+{"p2_client": 11, "locale": "sw-KE", "steps": 360, "dev": 0.296875, "test": 0.386, "kept_modules": 56}
+{"p2_client": 12, "locale": "cy-GB", "steps": 360, "dev": 0.390625, "test": 0.418, "kept_modules": 56}
+{"p2_client": 13, "locale": "cy-GB", "steps": 360, "dev": 0.421875, "test": 0.421, "kept_modules": 56}
+{"p2_client": 14, "locale": "am-ET", "steps": 360, "dev": 0.296875, "test": 0.276, "kept_modules": 56}
+{"p2_client": 15, "locale": "am-ET", "steps": 360, "dev": 0.296875, "test": 0.295, "kept_modules": 56}

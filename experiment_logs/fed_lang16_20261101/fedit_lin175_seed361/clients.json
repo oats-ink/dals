@@ -1,0 +1,194 @@
+[
+ {
+  "client": 0,
+  "locale": "zh-CN",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 1,
+  "locale": "zh-CN",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 2,
+  "locale": "en-US",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 3,
+  "locale": "en-US",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 4,
+  "locale": "ja-JP",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 5,
+  "locale": "ja-JP",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 6,
+  "locale": "ru-RU",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 7,
+  "locale": "ru-RU",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 8,
+  "locale": "fr-FR",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 9,
+  "locale": "fr-FR",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 10,
+  "locale": "id-ID",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 11,
+  "locale": "id-ID",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 12,
+  "locale": "th-TH",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 13,
+  "locale": "th-TH",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 14,
+  "locale": "de-DE",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 15,
+  "locale": "de-DE",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 16,
+  "locale": "hi-IN",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 17,
+  "locale": "hi-IN",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 18,
+  "locale": "fi-FI",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 19,
+  "locale": "fi-FI",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 20,
+  "locale": "ta-IN",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 21,
+  "locale": "ta-IN",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 22,
+  "locale": "sw-KE",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 23,
+  "locale": "sw-KE",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 24,
+  "locale": "mn-MN",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 25,
+  "locale": "mn-MN",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 26,
+  "locale": "my-MM",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 27,
+  "locale": "my-MM",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 28,
+  "locale": "cy-GB",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 29,
+  "locale": "cy-GB",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 30,
+  "locale": "am-ET",
+  "examples": 2879,
+  "coverage_factor": 1.0
+ },
+ {
+  "client": 31,
+  "locale": "am-ET",
+  "examples": 2878,
+  "coverage_factor": 1.0
+ }
+]

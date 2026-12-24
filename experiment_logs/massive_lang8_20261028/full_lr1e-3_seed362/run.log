@@ -1,0 +1,12 @@
+scripts/acl_generation/massive_parse_headroom.py:250: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  train = train.groupby("locale", group_keys=False).apply(
+scripts/acl_generation/massive_parse_headroom.py:255: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  .apply(lambda g: g.sample(n=min(args.dev_per_locale, len(g)), random_state=20261028))
+scripts/acl_generation/massive_parse_headroom.py:259: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  test = test.groupby("locale", group_keys=False).apply(
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"event": "training_start", "train": 46056, "time": "12:31:39"}
+scripts/acl_generation/massive_parse_headroom.py:325: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  loss_sum += float(loss)
+{"arm": "full", "lr": 0.001, "dev": 0.517578125, "test": 0.5775}

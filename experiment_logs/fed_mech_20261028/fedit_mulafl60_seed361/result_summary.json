@@ -1,0 +1,187 @@
+{
+ "arm": "fedit",
+ "personalize": "mulaf",
+ "lr": 0.003,
+ "rounds": 50,
+ "dev_curve": [
+  {
+   "round": 10,
+   "accuracy": 0.298828125,
+   "intent_accuracy": 0.541015625,
+   "by_locale": {
+    "am-ET": 0.015625,
+    "cy-GB": 0.1875,
+    "de-DE": 0.375,
+    "en-US": 0.484375,
+    "id-ID": 0.390625,
+    "sw-KE": 0.1875,
+    "th-TH": 0.40625,
+    "zh-CN": 0.34375
+   },
+   "up_bytes": 130744320
+  },
+  {
+   "round": 20,
+   "accuracy": 0.353515625,
+   "intent_accuracy": 0.619140625,
+   "by_locale": {
+    "am-ET": 0.078125,
+    "cy-GB": 0.296875,
+    "de-DE": 0.421875,
+    "en-US": 0.546875,
+    "id-ID": 0.46875,
+    "sw-KE": 0.25,
+    "th-TH": 0.34375,
+    "zh-CN": 0.421875
+   },
+   "up_bytes": 261488640
+  },
+  {
+   "round": 30,
+   "accuracy": 0.458984375,
+   "intent_accuracy": 0.6640625,
+   "by_locale": {
+    "am-ET": 0.234375,
+    "cy-GB": 0.359375,
+    "de-DE": 0.484375,
+    "en-US": 0.65625,
+    "id-ID": 0.546875,
+    "sw-KE": 0.34375,
+    "th-TH": 0.5625,
+    "zh-CN": 0.484375
+   },
+   "up_bytes": 392232960
+  },
+  {
+   "round": 40,
+   "accuracy": 0.478515625,
+   "intent_accuracy": 0.705078125,
+   "by_locale": {
+    "am-ET": 0.28125,
+    "cy-GB": 0.46875,
+    "de-DE": 0.484375,
+    "en-US": 0.65625,
+    "id-ID": 0.515625,
+    "sw-KE": 0.359375,
+    "th-TH": 0.59375,
+    "zh-CN": 0.46875
+   },
+   "up_bytes": 522977280
+  },
+  {
+   "round": 50,
+   "accuracy": 0.494140625,
+   "intent_accuracy": 0.716796875,
+   "by_locale": {
+    "am-ET": 0.34375,
+    "cy-GB": 0.421875,
+    "de-DE": 0.5,
+    "en-US": 0.625,
+    "id-ID": 0.609375,
+    "sw-KE": 0.328125,
+    "th-TH": 0.625,
+    "zh-CN": 0.5
+   },
+   "up_bytes": 653721600
+  }
+ ],
+ "dev": {
+  "accuracy": 0.494140625,
+  "intent_accuracy": 0.716796875,
+  "n": 512,
+  "by_locale": {
+   "am-ET": {
+    "exact": 0.34375,
+    "intent": 0.5625,
+    "n": 64
+   },
+   "cy-GB": {
+    "exact": 0.421875,
+    "intent": 0.65625,
+    "n": 64
+   },
+   "de-DE": {
+    "exact": 0.5,
+    "intent": 0.75,
+    "n": 64
+   },
+   "en-US": {
+    "exact": 0.625,
+    "intent": 0.796875,
+    "n": 64
+   },
+   "id-ID": {
+    "exact": 0.609375,
+    "intent": 0.796875,
+    "n": 64
+   },
+   "sw-KE": {
+    "exact": 0.328125,
+    "intent": 0.59375,
+    "n": 64
+   },
+   "th-TH": {
+    "exact": 0.625,
+    "intent": 0.765625,
+    "n": 64
+   },
+   "zh-CN": {
+    "exact": 0.5,
+    "intent": 0.8125,
+    "n": 64
+   }
+  }
+ },
+ "up_bytes": 653721600,
+ "down_bytes": 653721600,
+ "test": {
+  "accuracy": 0.565,
+  "intent_accuracy": 0.782875,
+  "n": 8000,
+  "by_locale": {
+   "am-ET": {
+    "exact": 0.358,
+    "intent": 0.621,
+    "n": 1000
+   },
+   "cy-GB": {
+    "exact": 0.5,
+    "intent": 0.737,
+    "n": 1000
+   },
+   "de-DE": {
+    "exact": 0.635,
+    "intent": 0.836,
+    "n": 1000
+   },
+   "en-US": {
+    "exact": 0.702,
+    "intent": 0.87,
+    "n": 1000
+   },
+   "id-ID": {
+    "exact": 0.629,
+    "intent": 0.846,
+    "n": 1000
+   },
+   "sw-KE": {
+    "exact": 0.486,
+    "intent": 0.719,
+    "n": 1000
+   },
+   "th-TH": {
+    "exact": 0.647,
+    "intent": 0.798,
+    "n": 1000
+   },
+   "zh-CN": {
+    "exact": 0.563,
+    "intent": 0.836,
+    "n": 1000
+   }
+  },
+  "records_count": 8000,
+  "records_sha256": "39e6418edeed9c12f5f9f99a9ac7bc1e2c4974c5546237d63f376effa62704ec"
+ },
+ "seconds": 3541.639105796814
+}

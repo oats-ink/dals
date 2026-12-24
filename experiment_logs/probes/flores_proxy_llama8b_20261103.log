@@ -1,0 +1,28 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 142.74it/s]
+{"locale": "zh-CN", "n": 200, "nll_token": 4.024791952510649, "nll_char": 3.394402851515005, "fertility": 1.3329028883454423}
+{"locale": "en-US", "n": 200, "nll_token": 4.137384013671447, "nll_char": 0.8816463412161664, "fertility": 1.0}
+{"locale": "de-DE", "n": 200, "nll_token": 3.4607650057829957, "nll_char": 0.9895481550671804, "fertility": 1.604142933164957}
+{"locale": "th-TH", "n": 200, "nll_token": 3.2913042864838506, "nll_char": 1.5767154537578725, "fertility": 2.2584161839022343}
+{"locale": "id-ID", "n": 200, "nll_token": 3.7904810267997098, "nll_char": 1.1368054300167483, "fertility": 1.5640536648586814}
+{"locale": "sw-KE", "n": 200, "nll_token": 4.6483025988835225, "nll_char": 1.7676736084527063, "fertility": 1.9437139218386534}
+{"locale": "am-ET", "n": 200, "nll_token": 1.9046852481958507, "nll_char": 4.142446779703267, "fertility": 7.526579186794991}
+{"locale": "cy-GB", "n": 200, "nll_token": 4.5813676118439215, "nll_char": 1.881117138616943, "fertility": 2.104354398045103}
+{"locale": "ja-JP", "n": 200, "nll_token": 3.8268377538251857, "nll_char": 2.8543324318743766, "fertility": 1.5480326649286666}
+{"locale": "ru-RU", "n": 200, "nll_token": 3.105881985965453, "nll_char": 1.003767991468408, "fertility": 1.6738733614637176}
+{"locale": "fr-FR", "n": 200, "nll_token": 3.2012009579765914, "nll_char": 0.9115390788478037, "fertility": 1.6209461794725417}
+{"locale": "hi-IN", "n": 200, "nll_token": 2.9647462516812677, "nll_char": 1.5823598578948481, "fertility": 2.5669276262363176}
+{"locale": "fi-FI", "n": 200, "nll_token": 3.679874880842086, "nll_char": 1.43155189493777, "fertility": 2.0076177083265545}
+{"locale": "ta-IN", "n": 200, "nll_token": 1.3164093530683922, "nll_char": 1.6199483136745194, "fertility": 7.676491766743181}
+{"locale": "mn-MN", "n": 200, "nll_token": 3.1172274407187435, "nll_char": 2.014725682290525, "fertility": 3.3516621797595345}
+{"locale": "my-MM", "n": 200, "nll_token": 1.2099549278409196, "nll_char": 1.7342137069436154, "fertility": 11.748187927411369}
+{"locale": "ml-IN", "n": 200, "nll_token": 1.1836745508248196, "nll_char": 1.6553059280053182, "fertility": 8.860796493317391}
+{"locale": "hy-AM", "n": 200, "nll_token": 1.0918936663872347, "nll_char": 1.5034135589215816, "fertility": 8.76737696362965}
+{"locale": "te-IN", "n": 200, "nll_token": 1.3896982118858587, "nll_char": 2.098831043420342, "fertility": 8.35361925132982}
+{"locale": "ms-MY", "n": 200, "nll_token": 4.027915581887102, "nll_char": 1.2198458574377837, "fertility": 1.627685664160427}
+{"locale": "tr-TR", "n": 200, "nll_token": 4.405130900957182, "nll_char": 1.2602743796480722, "fertility": 1.4220177214133007}
+{"locale": "vi-VN", "n": 200, "nll_token": 4.106539989653088, "nll_char": 1.1470578660844204, "fertility": 1.4116351932696052}
+{"locale": "pt-PT", "n": 200, "nll_token": 3.600010720343185, "nll_char": 1.0243942939755957, "fertility": 1.4916975039807823}
+{"locale": "es-ES", "n": 200, "nll_token": 3.5724148109629397, "nll_char": 0.9718614860539232, "fertility": 1.5518155829117974}

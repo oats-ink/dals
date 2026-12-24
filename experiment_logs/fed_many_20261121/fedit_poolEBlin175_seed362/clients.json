@@ -1,0 +1,434 @@
+[
+ {
+  "client": 0,
+  "locale": "en-US",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 1,
+  "locale": "en-US",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 2,
+  "locale": "en-US",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 3,
+  "locale": "en-US",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 4,
+  "locale": "en-US",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 5,
+  "locale": "en-US",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 6,
+  "locale": "de-DE",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "de-DE": 1.0
+  }
+ },
+ {
+  "client": 7,
+  "locale": "de-DE",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "de-DE": 1.0
+  }
+ },
+ {
+  "client": 8,
+  "locale": "de-DE",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "de-DE": 1.0
+  }
+ },
+ {
+  "client": 9,
+  "locale": "de-DE",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "de-DE": 1.0
+  }
+ },
+ {
+  "client": 10,
+  "locale": "de-DE",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "de-DE": 1.0
+  }
+ },
+ {
+  "client": 11,
+  "locale": "de-DE",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "de-DE": 1.0
+  }
+ },
+ {
+  "client": 12,
+  "locale": "zh-CN",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "zh-CN": 1.0
+  }
+ },
+ {
+  "client": 13,
+  "locale": "zh-CN",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "zh-CN": 1.0
+  }
+ },
+ {
+  "client": 14,
+  "locale": "zh-CN",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "zh-CN": 1.0
+  }
+ },
+ {
+  "client": 15,
+  "locale": "zh-CN",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "zh-CN": 1.0
+  }
+ },
+ {
+  "client": 16,
+  "locale": "zh-CN",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "zh-CN": 1.0
+  }
+ },
+ {
+  "client": 17,
+  "locale": "zh-CN",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "zh-CN": 1.0
+  }
+ },
+ {
+  "client": 18,
+  "locale": "id-ID",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 19,
+  "locale": "id-ID",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 20,
+  "locale": "id-ID",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 21,
+  "locale": "id-ID",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 22,
+  "locale": "id-ID",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 23,
+  "locale": "id-ID",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 24,
+  "locale": "th-TH",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "th-TH": 1.0
+  }
+ },
+ {
+  "client": 25,
+  "locale": "th-TH",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "th-TH": 1.0
+  }
+ },
+ {
+  "client": 26,
+  "locale": "th-TH",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "th-TH": 1.0
+  }
+ },
+ {
+  "client": 27,
+  "locale": "th-TH",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "th-TH": 1.0
+  }
+ },
+ {
+  "client": 28,
+  "locale": "th-TH",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "th-TH": 1.0
+  }
+ },
+ {
+  "client": 29,
+  "locale": "th-TH",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "th-TH": 1.0
+  }
+ },
+ {
+  "client": 30,
+  "locale": "sw-KE",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "sw-KE": 1.0
+  }
+ },
+ {
+  "client": 31,
+  "locale": "sw-KE",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "sw-KE": 1.0
+  }
+ },
+ {
+  "client": 32,
+  "locale": "sw-KE",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "sw-KE": 1.0
+  }
+ },
+ {
+  "client": 33,
+  "locale": "sw-KE",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "sw-KE": 1.0
+  }
+ },
+ {
+  "client": 34,
+  "locale": "sw-KE",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "sw-KE": 1.0
+  }
+ },
+ {
+  "client": 35,
+  "locale": "sw-KE",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "sw-KE": 1.0
+  }
+ },
+ {
+  "client": 36,
+  "locale": "cy-GB",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "cy-GB": 1.0
+  }
+ },
+ {
+  "client": 37,
+  "locale": "cy-GB",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "cy-GB": 1.0
+  }
+ },
+ {
+  "client": 38,
+  "locale": "cy-GB",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "cy-GB": 1.0
+  }
+ },
+ {
+  "client": 39,
+  "locale": "cy-GB",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "cy-GB": 1.0
+  }
+ },
+ {
+  "client": 40,
+  "locale": "cy-GB",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "cy-GB": 1.0
+  }
+ },
+ {
+  "client": 41,
+  "locale": "cy-GB",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "cy-GB": 1.0
+  }
+ },
+ {
+  "client": 42,
+  "locale": "am-ET",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "am-ET": 1.0
+  }
+ },
+ {
+  "client": 43,
+  "locale": "am-ET",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "am-ET": 1.0
+  }
+ },
+ {
+  "client": 44,
+  "locale": "am-ET",
+  "examples": 960,
+  "coverage_factor": 1.0,
+  "mix": {
+   "am-ET": 1.0
+  }
+ },
+ {
+  "client": 45,
+  "locale": "am-ET",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "am-ET": 1.0
+  }
+ },
+ {
+  "client": 46,
+  "locale": "am-ET",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "am-ET": 1.0
+  }
+ },
+ {
+  "client": 47,
+  "locale": "am-ET",
+  "examples": 959,
+  "coverage_factor": 1.0,
+  "mix": {
+   "am-ET": 1.0
+  }
+ }
+]

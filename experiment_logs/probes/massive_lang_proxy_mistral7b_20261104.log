@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.22s/it]
+Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.25s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.12s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.15s/it]
+{"locale": "zh-CN", "n": 200, "nll_token": 4.740863934454235, "nll_char": 6.075810400015929, "fertility": 1.7249823926073926, "task_loss": 2.332836325241159}
+{"locale": "en-US", "n": 200, "nll_token": 6.3516998725023095, "nll_char": 1.6147570082324338, "fertility": 1.0, "task_loss": 3.0068090354060164}
+{"locale": "ja-JP", "n": 200, "nll_token": 3.7163854655785236, "nll_char": 4.289870823811328, "fertility": 2.4142023462648465, "task_loss": 1.9567407440732827}
+{"locale": "ru-RU", "n": 200, "nll_token": 4.077484553872809, "nll_char": 1.781871956784284, "fertility": 2.053862914862915, "task_loss": 2.3888785654734104}
+{"locale": "fr-FR", "n": 200, "nll_token": 4.770993367781979, "nll_char": 1.6386009066359055, "fertility": 1.8514033535908536, "task_loss": 2.3937130230116987}
+{"locale": "id-ID", "n": 200, "nll_token": 5.274185035973312, "nll_char": 2.113419884443283, "fertility": 1.8515898545898546, "task_loss": 2.3171459158426497}
+{"locale": "th-TH", "n": 200, "nll_token": 2.5367761335963426, "nll_char": 2.691331248611232, "fertility": 4.51920994977245, "task_loss": 1.3056936417668803}
+{"locale": "de-DE", "n": 200, "nll_token": 5.512962440721917, "nll_char": 1.8207341927924663, "fertility": 1.6550055638805639, "task_loss": 2.5829135360172084}
+{"locale": "hi-IN", "n": 200, "nll_token": 2.1381243206406375, "nll_char": 2.3378374569733, "fertility": 5.234542408979909, "task_loss": 1.221151532629235}
+{"locale": "fi-FI", "n": 200, "nll_token": 5.65053500245773, "nll_char": 2.5343095841918375, "fertility": 2.0982043165168163, "task_loss": 2.3022899348414083}
+{"locale": "ta-IN", "n": 200, "nll_token": 1.855305766361348, "nll_char": 2.2347058901752463, "fertility": 6.8999775641025645, "task_loss": 0.9908517777996219}
+{"locale": "sw-KE", "n": 200, "nll_token": 5.962307668964787, "nll_char": 2.648141439674035, "fertility": 2.1031475954600953, "task_loss": 2.2895006953580332}
+{"locale": "mn-MN", "n": 200, "nll_token": 4.053997892173243, "nll_char": 2.7281232525526544, "fertility": 3.3714798951048954, "task_loss": 1.9011628156233489}
+{"locale": "my-MM", "n": 200, "nll_token": 1.8250870742804144, "nll_char": 2.8347893147343326, "fertility": 8.837248508436007, "task_loss": 0.8314814623680509}
+{"locale": "cy-GB", "n": 200, "nll_token": 5.8112868322683955, "nll_char": 2.7916574046272125, "fertility": 2.353168928293928, "task_loss": 2.25158539680595}
+{"locale": "am-ET", "n": 200, "nll_token": 2.059290647482879, "nll_char": 4.521309119133283, "fertility": 7.327364031801533, "task_loss": 1.0161798095703125}

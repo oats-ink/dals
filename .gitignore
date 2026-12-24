@@ -21,6 +21,8 @@ logs/
 *.safetensors
 *.ckpt
 *.log
+!experiment_logs/**
+!experiment_logs/**/*.log
 
 # OS / editor
 .DS_Store

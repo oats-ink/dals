@@ -1,0 +1,9 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"locale": "en-US", "n": 25, "nll_token": 6.745839216271225, "nll_char": 1.542805701737643, "fertility": 1.0, "task_loss": 3.4759357209299124}
+{"locale": "de-DE", "n": 25, "nll_token": 6.001387490166558, "nll_char": 1.7493923048258793, "fertility": 1.6588795648795651, "task_loss": 3.2031931433347194}
+{"locale": "zh-CN", "n": 25, "nll_token": 6.0171086398038, "nll_char": 4.976556017882842, "fertility": 0.9583348873348874, "task_loss": 3.2804449978768218}
+{"locale": "id-ID", "n": 25, "nll_token": 5.885493899887032, "nll_char": 1.8726571499640556, "fertility": 1.5966364746364747, "task_loss": 3.0645091452436124}
+{"locale": "th-TH", "n": 25, "nll_token": 3.366253463149805, "nll_char": 2.1401637552923694, "fertility": 2.7059248529248534, "task_loss": 2.243152557944702}
+{"locale": "sw-KE", "n": 25, "nll_token": 6.787988624187431, "nll_char": 2.79422400746177, "fertility": 2.183960705960706, "task_loss": 2.7847842140010455}
+{"locale": "cy-GB", "n": 25, "nll_token": 6.555461660201991, "nll_char": 2.7852558496579602, "fertility": 2.4216158286158285, "task_loss": 2.7909024019196558}
+{"locale": "am-ET", "n": 25, "nll_token": 3.3203021372759443, "nll_char": 4.689149014994476, "fertility": 4.637479964479964, "task_loss": 1.72041156633214}

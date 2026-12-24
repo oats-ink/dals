@@ -105,6 +105,14 @@ def test_paper_configs_match_runs_csv_and_have_no_private_paths():
     assert len(configs) == len(runs_df) == 474
 
 
+def test_raw_experiment_logs_match_runs_csv():
+    spec = importlib.util.spec_from_file_location("verify_logs", REPO / "scripts" / "eval" / "verify_logs.py")
+    mod = importlib.util.module_from_spec(spec)
+    assert spec and spec.loader
+    spec.loader.exec_module(mod)
+    mod.main()
+
+
 def test_make_paper_assets_end_to_end():
     if importlib.util.find_spec("scipy") is None or importlib.util.find_spec("matplotlib") is None:
         return

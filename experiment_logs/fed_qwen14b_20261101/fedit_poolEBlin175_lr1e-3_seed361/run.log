@@ -1,0 +1,19 @@
+scripts/acl_generation/fed_massive_parse.py:354: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  train = train.groupby("locale", group_keys=False).apply(
+scripts/acl_generation/fed_massive_parse.py:358: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  .apply(lambda g: g.sample(n=min(args.dev_per_locale, len(g)), random_state=20261028))
+scripts/acl_generation/fed_massive_parse.py:362: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  test = test.groupby("locale", group_keys=False).apply(
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]
+Loading checkpoint shards:  12%|█▎        | 1/8 [00:00<00:04,  1.57it/s]
+Loading checkpoint shards:  25%|██▌       | 2/8 [00:01<00:04,  1.31it/s]
+Loading checkpoint shards:  38%|███▊      | 3/8 [00:02<00:04,  1.18it/s]
+Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.18it/s]
+Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.16it/s]
+Loading checkpoint shards:  75%|███████▌  | 6/8 [00:04<00:01,  1.23it/s]
+Loading checkpoint shards:  88%|████████▊ | 7/8 [00:05<00:00,  1.19it/s]
+Loading checkpoint shards: 100%|██████████| 8/8 [00:05<00:00,  1.37it/s]
+{"event": "training_start", "clients": 16, "numel": 6291456, "k_up": 6291456, "time": "02:34:19"}
+{"personalize": "pool", "dev": 0.5625, "test": 0.637}

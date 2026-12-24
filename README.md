@@ -31,6 +31,7 @@ Standard federated LoRA fine-tuning treats every language alike—giving every c
 │   └── reproduce/                 # End-to-end training & paper table/figure reproduction scripts
 ├── configs/
 │   └── paper_runs.json            # Exact sanitized configurations and runtimes for all 474 paper runs
+├── experiment_logs/               # Raw sanitized per-round training logs (log.jsonl), stdout (run.log), status.json, result_summary.json & master timeline across all paper stages
 ├── results/                       # Aggregated paper CSV/JSON/JSONL results (curves, proxies, significance)
 └── tests/                         # Fast CPU unit tests
 ```
@@ -109,9 +110,14 @@ bash scripts/reproduce/run_tasks_and_models.sh mix      # or: imb, lang16, many,
 bash scripts/reproduce/run_tasks_and_models.sh qwen7b   # or: llama8b, mistral7b, gemma9b, qwen14b, swap
 ```
 
-### 3. Reconstruct Any of the 474 Paper Run Configurations
+### 3. Reconstruct Any of the 474 Paper Run Configurations & Audit Raw Training Logs
 
 Every completed paper run configuration across all 15 experimental stages is archived in `configs/paper_runs.json`. Use `scripts/eval/replicate_args.py` to print exact CLI flags from any saved `config.json`.
+
+Raw sanitized server execution logs for all completed runs across the 20 paper stages (474 federated runs + centralized reference + rate probes + saved-adapter probes) are archived under `experiment_logs/`:
+- `experiment_logs/master_timeline.log`: chronological execution log across all runs
+- `experiment_logs/probes/`: raw distance-proxy, FLORES-200, and alignment probe logs
+- `experiment_logs/<stage>/<run>/`: per-round training logs (`log.jsonl`), stdout/stderr (`run.log`), completion status & wall-clock seconds (`status.json`), allocated steps (`allocation.json`), client splits (`clients.json`), and full metrics summary (`result_summary.json` including `dev_curve`, per-locale metrics, `pool_lambda_trace`, `pool_snr`, `resid_norm`, and SHA-256 checksums of the per-utterance test prediction records).
 
 ### 4. Diagnostics & Statistical Tests
 

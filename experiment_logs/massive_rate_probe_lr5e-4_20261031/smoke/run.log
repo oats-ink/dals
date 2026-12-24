@@ -1,0 +1,7 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"locale": "zh-CN", "step": 0, "dev_nll_seq": 66.88577699661255, "dev_nll_tok": 3.138335376191349, "dev_nll_median": 65.94404411315918, "update_norm": 0.0, "train_loss": null, "seconds": 2.7}
+{"locale": "zh-CN", "step": 5, "dev_nll_seq": 52.787105321884155, "dev_nll_tok": 2.476814337140304, "dev_nll_median": 52.89155387878418, "update_norm": 1.3351790261181404, "train_loss": 3.0873773813247682, "seconds": 3.6}
+{"locale": "zh-CN", "step": 10, "dev_nll_seq": 34.89522171020508, "dev_nll_tok": 1.6373124556107954, "dev_nll_median": 35.27508544921875, "update_norm": 2.4133854687459926, "train_loss": 2.3516822695732116, "seconds": 4.5}
+{"locale": "en-US", "step": 0, "dev_nll_seq": 57.047035932540894, "dev_nll_tok": 3.0836235252586572, "dev_nll_median": 55.48271179199219, "update_norm": 0.0, "train_loss": null, "seconds": 5.3}
+{"locale": "en-US", "step": 5, "dev_nll_seq": 44.15543293952942, "dev_nll_tok": 2.3867801975559546, "dev_nll_median": 42.710466384887695, "update_norm": 1.3436936551024543, "train_loss": 3.051850438117981, "seconds": 6.2}
+{"locale": "en-US", "step": 10, "dev_nll_seq": 29.16951459646225, "dev_nll_tok": 1.5767304703995988, "dev_nll_median": 29.949427604675293, "update_norm": 2.3861186893354605, "train_loss": 2.168310010433197, "seconds": 7.1}

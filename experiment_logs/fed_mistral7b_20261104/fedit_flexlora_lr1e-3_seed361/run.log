@@ -1,0 +1,15 @@
+scripts/acl_generation/fed_massive_parse.py:321: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  train = train.groupby("locale", group_keys=False).apply(
+scripts/acl_generation/fed_massive_parse.py:325: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  .apply(lambda g: g.sample(n=min(args.dev_per_locale, len(g)), random_state=20261028))
+scripts/acl_generation/fed_massive_parse.py:329: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  test = test.groupby("locale", group_keys=False).apply(
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.10s/it]
+Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.07s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.02it/s]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.01s/it]
+{"event": "training_start", "clients": 16, "numel": 3407872, "k_up": 3407872, "time": "22:04:26"}
+{"arm": "fedit", "lr": 0.001, "dev": 0.4765625, "test": 0.567}
