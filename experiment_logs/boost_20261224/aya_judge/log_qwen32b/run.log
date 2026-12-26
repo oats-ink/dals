@@ -1,0 +1,655 @@
+CMD: /opt/miniconda3/bin/python scripts/eval/aya_llm_judge.py --judge <HOME>/models/Qwen3-32B --aya-dir data/aya_dataset/data --jobs-json <REPO_ROOT>/runs/boost/aya_judge/jobs_qwen32b.json --batch-size 8 --max-new-tokens 16
+
+
+Loading checkpoint shards:   0%|          | 0/17 [00:00<?, ?it/s]
+Loading checkpoint shards:   6%|▌         | 1/17 [00:00<00:15,  1.01it/s]
+Loading checkpoint shards:  12%|█▏        | 2/17 [00:01<00:13,  1.09it/s]
+Loading checkpoint shards:  18%|█▊        | 3/17 [00:02<00:12,  1.15it/s]
+Loading checkpoint shards:  24%|██▎       | 4/17 [00:03<00:10,  1.19it/s]
+Loading checkpoint shards:  29%|██▉       | 5/17 [00:04<00:09,  1.22it/s]
+Loading checkpoint shards:  35%|███▌      | 6/17 [00:05<00:08,  1.24it/s]
+Loading checkpoint shards:  41%|████      | 7/17 [00:05<00:07,  1.25it/s]
+Loading checkpoint shards:  47%|████▋     | 8/17 [00:06<00:07,  1.27it/s]
+Loading checkpoint shards:  53%|█████▎    | 9/17 [00:07<00:06,  1.28it/s]
+Loading checkpoint shards:  59%|█████▉    | 10/17 [00:08<00:05,  1.29it/s]
+Loading checkpoint shards:  65%|██████▍   | 11/17 [00:08<00:04,  1.29it/s]
+Loading checkpoint shards:  71%|███████   | 12/17 [00:09<00:04,  1.21it/s]
+Loading checkpoint shards:  76%|███████▋  | 13/17 [00:10<00:03,  1.14it/s]
+Loading checkpoint shards:  82%|████████▏ | 14/17 [00:11<00:02,  1.11it/s]
+Loading checkpoint shards:  88%|████████▊ | 15/17 [00:12<00:01,  1.11it/s]
+Loading checkpoint shards:  94%|█████████▍| 16/17 [00:13<00:00,  1.10it/s]
+Loading checkpoint shards: 100%|██████████| 17/17 [00:14<00:00,  1.14it/s]
+Loading checkpoint shards: 100%|██████████| 17/17 [00:14<00:00,  1.18it/s]
+[DALS vs FedIT] Loaded 1200 matched test pairs across 8 locales.
+  Pass 1 (DALS=A, FedIT=B)...
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+  sample raw outputs: ['VERDICT: TIE', 'VERDICT: A', 'VERDICT: TIE']
+  judged 8/1200 (2.1s, parse_fails=0)
+  judged 88/1200 (19.9s, parse_fails=0)
+  judged 168/1200 (43.7s, parse_fails=0)
+  judged 248/1200 (75.9s, parse_fails=0)
+  judged 328/1200 (104.2s, parse_fails=0)
+  judged 408/1200 (128.2s, parse_fails=0)
+  judged 488/1200 (151.0s, parse_fails=0)
+  judged 568/1200 (169.5s, parse_fails=0)
+  judged 648/1200 (211.4s, parse_fails=0)
+  judged 728/1200 (271.4s, parse_fails=0)
+  judged 808/1200 (346.1s, parse_fails=5)
+  judged 888/1200 (421.5s, parse_fails=10)
+  judged 968/1200 (453.8s, parse_fails=10)
+  judged 1048/1200 (478.0s, parse_fails=10)
+  judged 1128/1200 (507.8s, parse_fails=10)
+  judged 1200/1200 (534.5s, parse_fails=10)
+  Pass 2 (FedIT=A, DALS=B)...
+  sample raw outputs: ['VERDICT: TIE', 'VERDICT: A', 'VERDICT: TIE']
+  judged 8/1200 (1.7s, parse_fails=0)
+  judged 88/1200 (20.1s, parse_fails=0)
+  judged 168/1200 (44.6s, parse_fails=0)
+  judged 248/1200 (77.5s, parse_fails=0)
+  judged 328/1200 (106.3s, parse_fails=0)
+  judged 408/1200 (130.7s, parse_fails=0)
+  judged 488/1200 (153.8s, parse_fails=0)
+  judged 568/1200 (172.4s, parse_fails=0)
+  judged 648/1200 (214.7s, parse_fails=0)
+  judged 728/1200 (275.1s, parse_fails=0)
+  judged 808/1200 (350.1s, parse_fails=5)
+  judged 888/1200 (425.5s, parse_fails=10)
+  judged 968/1200 (457.8s, parse_fails=10)
+  judged 1048/1200 (482.0s, parse_fails=10)
+  judged 1128/1200 (511.8s, parse_fails=10)
+  judged 1200/1200 (538.5s, parse_fails=10)
+{
+  "judge": "Qwen3-32B",
+  "name1": "DALS",
+  "name2": "FedIT",
+  "position_consistency_pct": 61.08,
+  "all": {
+    "n": 1200,
+    "win1": 246,
+    "win2": 246,
+    "tie": 708,
+    "win1_rate": 20.5,
+    "win2_rate": 20.5,
+    "tie_rate": 59.0,
+    "win1_excl_tie": 50.0,
+    "net_margin_pct": 0.0,
+    "p_value": 1.0
+  },
+  "high": {
+    "n": 600,
+    "win1": 135,
+    "win2": 149,
+    "tie": 316,
+    "win1_rate": 22.5,
+    "win2_rate": 24.83,
+    "tie_rate": 52.67,
+    "win1_excl_tie": 47.54,
+    "net_margin_pct": -2.33,
+    "p_value": 0.44052008045022384
+  },
+  "low": {
+    "n": 600,
+    "win1": 111,
+    "win2": 97,
+    "tie": 392,
+    "win1_rate": 18.5,
+    "win2_rate": 16.17,
+    "tie_rate": 65.33,
+    "win1_excl_tie": 53.37,
+    "net_margin_pct": 2.33,
+    "p_value": 0.36741942071131056
+  }
+}
+[DALS vs FedIT] Loaded 1200 matched test pairs across 8 locales.
+  Pass 1 (DALS=A, FedIT=B)...
+  sample raw outputs: ['VERDICT: TIE', 'VERDICT: A', 'VERDICT: B']
+  judged 8/1200 (1.9s, parse_fails=0)
+  judged 88/1200 (20.6s, parse_fails=0)
+  judged 168/1200 (46.2s, parse_fails=0)
+  judged 248/1200 (76.4s, parse_fails=0)
+  judged 328/1200 (104.9s, parse_fails=0)
+  judged 408/1200 (129.0s, parse_fails=0)
+  judged 488/1200 (152.2s, parse_fails=0)
+  judged 568/1200 (171.1s, parse_fails=0)
+  judged 648/1200 (211.7s, parse_fails=0)
+  judged 728/1200 (272.2s, parse_fails=0)
+  judged 808/1200 (346.9s, parse_fails=5)
+  judged 888/1200 (423.3s, parse_fails=11)
+  judged 968/1200 (455.1s, parse_fails=11)
+  judged 1048/1200 (479.9s, parse_fails=11)
+  judged 1128/1200 (510.0s, parse_fails=11)
+  judged 1200/1200 (536.9s, parse_fails=11)
+  Pass 2 (FedIT=A, DALS=B)...
+  sample raw outputs: ['VERDICT: TIE', 'VERDICT: A', 'VERDICT: A']
+  judged 8/1200 (1.9s, parse_fails=0)
+  judged 88/1200 (20.5s, parse_fails=0)
+  judged 168/1200 (46.2s, parse_fails=0)
+  judged 248/1200 (76.7s, parse_fails=0)
+  judged 328/1200 (105.2s, parse_fails=0)
+  judged 408/1200 (129.2s, parse_fails=0)
+  judged 488/1200 (152.3s, parse_fails=0)
+  judged 568/1200 (171.3s, parse_fails=0)
+  judged 648/1200 (211.9s, parse_fails=0)
+  judged 728/1200 (272.4s, parse_fails=0)
+  judged 808/1200 (347.2s, parse_fails=5)
+  judged 888/1200 (423.7s, parse_fails=11)
+  judged 968/1200 (455.6s, parse_fails=11)
+  judged 1048/1200 (480.6s, parse_fails=11)
+  judged 1128/1200 (510.9s, parse_fails=11)
+  judged 1200/1200 (537.9s, parse_fails=11)
+{
+  "judge": "Qwen3-32B",
+  "name1": "DALS",
+  "name2": "FedIT",
+  "position_consistency_pct": 58.75,
+  "all": {
+    "n": 1200,
+    "win1": 231,
+    "win2": 218,
+    "tie": 751,
+    "win1_rate": 19.25,
+    "win2_rate": 18.17,
+    "tie_rate": 62.58,
+    "win1_excl_tie": 51.45,
+    "net_margin_pct": 1.08,
+    "p_value": 0.5712284164909452
+  },
+  "high": {
+    "n": 600,
+    "win1": 126,
+    "win2": 138,
+    "tie": 336,
+    "win1_rate": 21.0,
+    "win2_rate": 23.0,
+    "tie_rate": 56.0,
+    "win1_excl_tie": 47.73,
+    "net_margin_pct": -2.0,
+    "p_value": 0.49847811821454946
+  },
+  "low": {
+    "n": 600,
+    "win1": 105,
+    "win2": 80,
+    "tie": 415,
+    "win1_rate": 17.5,
+    "win2_rate": 13.33,
+    "tie_rate": 69.17,
+    "win1_excl_tie": 56.76,
+    "net_margin_pct": 4.17,
+    "p_value": 0.07736219136402112
+  }
+}
+[DALS vs Uniform35] Loaded 1200 matched test pairs across 8 locales.
+  Pass 1 (DALS=A, Uniform35=B)...
+  sample raw outputs: ['VERDICT: TIE', 'VERDICT: A', 'VERDICT: TIE']
+  judged 8/1200 (1.8s, parse_fails=0)
+  judged 88/1200 (19.8s, parse_fails=0)
+  judged 168/1200 (43.7s, parse_fails=0)
+  judged 248/1200 (74.1s, parse_fails=0)
+  judged 328/1200 (103.0s, parse_fails=0)
+  judged 408/1200 (127.4s, parse_fails=0)
+  judged 488/1200 (150.5s, parse_fails=0)
+  judged 568/1200 (169.0s, parse_fails=0)
+  judged 648/1200 (210.2s, parse_fails=0)
+  judged 728/1200 (270.5s, parse_fails=0)
+  judged 808/1200 (345.3s, parse_fails=5)
+  judged 888/1200 (420.6s, parse_fails=10)
+  judged 968/1200 (452.2s, parse_fails=10)
+  judged 1048/1200 (476.0s, parse_fails=10)
+  judged 1128/1200 (505.8s, parse_fails=10)
+  judged 1200/1200 (533.3s, parse_fails=10)
+  Pass 2 (Uniform35=A, DALS=B)...
+  sample raw outputs: ['VERDICT: TIE', 'VERDICT: A', 'VERDICT: TIE']
+  judged 8/1200 (1.9s, parse_fails=0)
+  judged 88/1200 (19.9s, parse_fails=0)
+  judged 168/1200 (43.8s, parse_fails=0)
+  judged 248/1200 (74.3s, parse_fails=0)
+  judged 328/1200 (103.3s, parse_fails=0)
+  judged 408/1200 (127.6s, parse_fails=0)
+  judged 488/1200 (150.7s, parse_fails=0)
+  judged 568/1200 (169.2s, parse_fails=0)
+  judged 648/1200 (210.5s, parse_fails=0)
+  judged 728/1200 (271.1s, parse_fails=0)
+  judged 808/1200 (345.9s, parse_fails=5)
+  judged 888/1200 (421.4s, parse_fails=10)
+  judged 968/1200 (453.2s, parse_fails=10)
+  judged 1048/1200 (477.2s, parse_fails=10)
+  judged 1128/1200 (507.1s, parse_fails=10)
+  judged 1200/1200 (534.4s, parse_fails=10)
+{
+  "judge": "Qwen3-32B",
+  "name1": "DALS",
+  "name2": "Uniform35",
+  "position_consistency_pct": 58.5,
+  "all": {
+    "n": 1200,
+    "win1": 231,
+    "win2": 244,
+    "tie": 725,
+    "win1_rate": 19.25,
+    "win2_rate": 20.33,
+    "tie_rate": 60.42,
+    "win1_excl_tie": 48.63,
+    "net_margin_pct": -1.08,
+    "p_value": 0.5819558020870174
+  },
+  "high": {
+    "n": 600,
+    "win1": 129,
+    "win2": 144,
+    "tie": 327,
+    "win1_rate": 21.5,
+    "win2_rate": 24.0,
+    "tie_rate": 54.5,
+    "win1_excl_tie": 47.25,
+    "net_margin_pct": -2.5,
+    "p_value": 0.3968589885475761
+  },
+  "low": {
+    "n": 600,
+    "win1": 102,
+    "win2": 100,
+    "tie": 398,
+    "win1_rate": 17.0,
+    "win2_rate": 16.67,
+    "tie_rate": 66.33,
+    "win1_excl_tie": 50.5,
+    "net_margin_pct": 0.33,
+    "p_value": 0.9439304738571273
+  }
+}
+[DALS vs Uniform35] Loaded 1200 matched test pairs across 8 locales.
+  Pass 1 (DALS=A, Uniform35=B)...
+  sample raw outputs: ['VERDICT: A', 'VERDICT: A', 'VERDICT: A']
+  judged 8/1200 (1.7s, parse_fails=0)
+  judged 88/1200 (20.5s, parse_fails=0)
+  judged 168/1200 (46.5s, parse_fails=0)
+  judged 248/1200 (78.5s, parse_fails=0)
+  judged 328/1200 (108.7s, parse_fails=0)
+  judged 408/1200 (133.0s, parse_fails=0)
+  judged 488/1200 (156.1s, parse_fails=0)
+  judged 568/1200 (174.4s, parse_fails=0)
+  judged 648/1200 (214.9s, parse_fails=0)
+  judged 728/1200 (275.3s, parse_fails=0)
+  judged 808/1200 (350.1s, parse_fails=5)
+  judged 888/1200 (427.2s, parse_fails=11)
+  judged 968/1200 (458.9s, parse_fails=11)
+  judged 1048/1200 (483.3s, parse_fails=11)
+  judged 1128/1200 (513.8s, parse_fails=11)
+  judged 1200/1200 (540.5s, parse_fails=11)
+  Pass 2 (Uniform35=A, DALS=B)...
+  sample raw outputs: ['VERDICT: B', 'VERDICT: B', 'VERDICT: B']
+  judged 8/1200 (1.7s, parse_fails=0)
+  judged 88/1200 (20.6s, parse_fails=0)
+  judged 168/1200 (46.7s, parse_fails=0)
+  judged 248/1200 (78.8s, parse_fails=0)
+  judged 328/1200 (109.0s, parse_fails=0)
+  judged 408/1200 (133.4s, parse_fails=0)
+  judged 488/1200 (156.6s, parse_fails=0)
+  judged 568/1200 (174.7s, parse_fails=0)
+  judged 648/1200 (215.2s, parse_fails=0)
+  judged 728/1200 (275.5s, parse_fails=0)
+  judged 808/1200 (350.6s, parse_fails=5)
+  judged 888/1200 (427.6s, parse_fails=11)
+  judged 968/1200 (460.2s, parse_fails=11)
+  judged 1048/1200 (484.7s, parse_fails=11)
+  judged 1128/1200 (515.1s, parse_fails=11)
+  judged 1200/1200 (541.9s, parse_fails=11)
+{
+  "judge": "Qwen3-32B",
+  "name1": "DALS",
+  "name2": "Uniform35",
+  "position_consistency_pct": 60.08,
+  "all": {
+    "n": 1200,
+    "win1": 250,
+    "win2": 235,
+    "tie": 715,
+    "win1_rate": 20.83,
+    "win2_rate": 19.58,
+    "tie_rate": 59.58,
+    "win1_excl_tie": 51.55,
+    "net_margin_pct": 1.25,
+    "p_value": 0.5250098938425386
+  },
+  "high": {
+    "n": 600,
+    "win1": 143,
+    "win2": 134,
+    "tie": 323,
+    "win1_rate": 23.83,
+    "win2_rate": 22.33,
+    "tie_rate": 53.83,
+    "win1_excl_tie": 51.62,
+    "net_margin_pct": 1.5,
+    "p_value": 0.6308282143258452
+  },
+  "low": {
+    "n": 600,
+    "win1": 107,
+    "win2": 101,
+    "tie": 392,
+    "win1_rate": 17.83,
+    "win2_rate": 16.83,
+    "tie_rate": 65.33,
+    "win1_excl_tie": 51.44,
+    "net_margin_pct": 1.0,
+    "p_value": 0.7289185538924636
+  }
+}
+[DALS vs FedIT] Loaded 1200 matched test pairs across 8 locales.
+  Pass 1 (DALS=A, FedIT=B)...
+  sample raw outputs: ['VERDICT: B', 'VERDICT: A', 'VERDICT: B']
+  judged 8/1200 (2.9s, parse_fails=0)
+  judged 88/1200 (39.7s, parse_fails=0)
+  judged 168/1200 (68.6s, parse_fails=0)
+  judged 248/1200 (87.3s, parse_fails=0)
+  judged 328/1200 (108.6s, parse_fails=0)
+  judged 408/1200 (128.6s, parse_fails=0)
+  judged 488/1200 (173.8s, parse_fails=2)
+  judged 568/1200 (242.1s, parse_fails=3)
+  judged 648/1200 (279.1s, parse_fails=3)
+  judged 728/1200 (298.5s, parse_fails=3)
+  judged 808/1200 (344.8s, parse_fails=3)
+  judged 888/1200 (404.1s, parse_fails=3)
+  judged 968/1200 (479.0s, parse_fails=8)
+  judged 1048/1200 (553.7s, parse_fails=13)
+  judged 1128/1200 (587.5s, parse_fails=13)
+  judged 1200/1200 (606.1s, parse_fails=13)
+  Pass 2 (FedIT=A, DALS=B)...
+  sample raw outputs: ['VERDICT: B', 'VERDICT: B', 'VERDICT: B']
+  judged 8/1200 (2.9s, parse_fails=0)
+  judged 88/1200 (39.4s, parse_fails=0)
+  judged 168/1200 (68.3s, parse_fails=0)
+  judged 248/1200 (86.9s, parse_fails=0)
+  judged 328/1200 (108.1s, parse_fails=0)
+  judged 408/1200 (128.0s, parse_fails=0)
+  judged 488/1200 (173.2s, parse_fails=2)
+  judged 568/1200 (241.3s, parse_fails=3)
+  judged 648/1200 (278.2s, parse_fails=3)
+  judged 728/1200 (297.5s, parse_fails=3)
+  judged 808/1200 (343.5s, parse_fails=3)
+  judged 888/1200 (402.4s, parse_fails=3)
+  judged 968/1200 (476.6s, parse_fails=8)
+  judged 1048/1200 (550.8s, parse_fails=13)
+  judged 1128/1200 (584.5s, parse_fails=13)
+  judged 1200/1200 (603.2s, parse_fails=13)
+{
+  "judge": "Qwen3-32B",
+  "name1": "DALS",
+  "name2": "FedIT",
+  "position_consistency_pct": 56.0,
+  "all": {
+    "n": 1200,
+    "win1": 276,
+    "win2": 257,
+    "tie": 667,
+    "win1_rate": 23.0,
+    "win2_rate": 21.42,
+    "tie_rate": 55.58,
+    "win1_excl_tie": 51.78,
+    "net_margin_pct": 1.58,
+    "p_value": 0.4356155104067855
+  },
+  "high": {
+    "n": 600,
+    "win1": 137,
+    "win2": 192,
+    "tie": 271,
+    "win1_rate": 22.83,
+    "win2_rate": 32.0,
+    "tie_rate": 45.17,
+    "win1_excl_tie": 41.64,
+    "net_margin_pct": -9.17,
+    "p_value": 0.0028534180871508594
+  },
+  "low": {
+    "n": 600,
+    "win1": 139,
+    "win2": 65,
+    "tie": 396,
+    "win1_rate": 23.17,
+    "win2_rate": 10.83,
+    "tie_rate": 66.0,
+    "win1_excl_tie": 68.14,
+    "net_margin_pct": 12.33,
+    "p_value": 2.390643075941075e-07
+  }
+}
+[DALS vs FedIT] Loaded 1200 matched test pairs across 8 locales.
+  Pass 1 (DALS=A, FedIT=B)...
+  sample raw outputs: ['VERDICT: B', 'VERDICT: B', 'VERDICT: B']
+  judged 8/1200 (2.0s, parse_fails=0)
+  judged 88/1200 (37.2s, parse_fails=0)
+  judged 168/1200 (69.2s, parse_fails=0)
+  judged 248/1200 (88.6s, parse_fails=0)
+  judged 328/1200 (108.5s, parse_fails=0)
+  judged 408/1200 (129.0s, parse_fails=0)
+  judged 488/1200 (172.0s, parse_fails=0)
+  judged 568/1200 (241.2s, parse_fails=1)
+  judged 648/1200 (278.6s, parse_fails=1)
+  judged 728/1200 (297.9s, parse_fails=1)
+  judged 808/1200 (345.4s, parse_fails=1)
+  judged 888/1200 (405.9s, parse_fails=1)
+  judged 968/1200 (480.3s, parse_fails=6)
+  judged 1048/1200 (556.2s, parse_fails=12)
+  judged 1128/1200 (589.5s, parse_fails=12)
+  judged 1200/1200 (608.0s, parse_fails=12)
+  Pass 2 (FedIT=A, DALS=B)...
+  sample raw outputs: ['VERDICT: B', 'VERDICT: B', 'VERDICT: A']
+  judged 8/1200 (2.0s, parse_fails=0)
+  judged 88/1200 (36.9s, parse_fails=0)
+  judged 168/1200 (68.7s, parse_fails=0)
+  judged 248/1200 (88.2s, parse_fails=0)
+  judged 328/1200 (108.1s, parse_fails=0)
+  judged 408/1200 (128.5s, parse_fails=0)
+  judged 488/1200 (171.2s, parse_fails=0)
+  judged 568/1200 (239.9s, parse_fails=1)
+  judged 648/1200 (277.2s, parse_fails=1)
+  judged 728/1200 (296.6s, parse_fails=1)
+  judged 808/1200 (343.9s, parse_fails=1)
+  judged 888/1200 (404.0s, parse_fails=1)
+  judged 968/1200 (478.2s, parse_fails=6)
+  judged 1048/1200 (554.1s, parse_fails=12)
+  judged 1128/1200 (587.6s, parse_fails=12)
+  judged 1200/1200 (606.0s, parse_fails=12)
+{
+  "judge": "Qwen3-32B",
+  "name1": "DALS",
+  "name2": "FedIT",
+  "position_consistency_pct": 56.83,
+  "all": {
+    "n": 1200,
+    "win1": 290,
+    "win2": 248,
+    "tie": 662,
+    "win1_rate": 24.17,
+    "win2_rate": 20.67,
+    "tie_rate": 55.17,
+    "win1_excl_tie": 53.9,
+    "net_margin_pct": 3.5,
+    "p_value": 0.07702448419148801
+  },
+  "high": {
+    "n": 600,
+    "win1": 153,
+    "win2": 174,
+    "tie": 273,
+    "win1_rate": 25.5,
+    "win2_rate": 29.0,
+    "tie_rate": 45.5,
+    "win1_excl_tie": 46.79,
+    "net_margin_pct": -3.5,
+    "p_value": 0.2686986313239077
+  },
+  "low": {
+    "n": 600,
+    "win1": 137,
+    "win2": 74,
+    "tie": 389,
+    "win1_rate": 22.83,
+    "win2_rate": 12.33,
+    "tie_rate": 64.83,
+    "win1_excl_tie": 64.93,
+    "net_margin_pct": 10.5,
+    "p_value": 1.7216930084106238e-05
+  }
+}
+[DALS-steps vs FedIT] Loaded 1200 matched test pairs across 8 locales.
+  Pass 1 (DALS-steps=A, FedIT=B)...
+  sample raw outputs: ['VERDICT: B', 'VERDICT: B', 'VERDICT: B']
+  judged 8/1200 (2.9s, parse_fails=0)
+  judged 88/1200 (40.9s, parse_fails=0)
+  judged 168/1200 (70.1s, parse_fails=0)
+  judged 248/1200 (89.6s, parse_fails=0)
+  judged 328/1200 (110.6s, parse_fails=0)
+  judged 408/1200 (130.9s, parse_fails=0)
+  judged 488/1200 (176.0s, parse_fails=2)
+  judged 568/1200 (244.0s, parse_fails=3)
+  judged 648/1200 (281.5s, parse_fails=3)
+  judged 728/1200 (300.9s, parse_fails=3)
+  judged 808/1200 (348.0s, parse_fails=3)
+  judged 888/1200 (408.1s, parse_fails=3)
+  judged 968/1200 (481.0s, parse_fails=8)
+  judged 1048/1200 (555.4s, parse_fails=13)
+  judged 1128/1200 (590.1s, parse_fails=13)
+  judged 1200/1200 (608.3s, parse_fails=13)
+  Pass 2 (FedIT=A, DALS-steps=B)...
+  sample raw outputs: ['VERDICT: B', 'VERDICT: A', 'VERDICT: B']
+  judged 8/1200 (2.9s, parse_fails=0)
+  judged 88/1200 (40.7s, parse_fails=0)
+  judged 168/1200 (69.8s, parse_fails=0)
+  judged 248/1200 (89.2s, parse_fails=0)
+  judged 328/1200 (110.2s, parse_fails=0)
+  judged 408/1200 (130.5s, parse_fails=0)
+  judged 488/1200 (175.3s, parse_fails=2)
+  judged 568/1200 (243.1s, parse_fails=3)
+  judged 648/1200 (280.8s, parse_fails=3)
+  judged 728/1200 (300.2s, parse_fails=3)
+  judged 808/1200 (347.1s, parse_fails=3)
+  judged 888/1200 (407.6s, parse_fails=3)
+  judged 968/1200 (480.8s, parse_fails=8)
+  judged 1048/1200 (555.4s, parse_fails=13)
+  judged 1128/1200 (590.2s, parse_fails=13)
+  judged 1200/1200 (608.5s, parse_fails=13)
+{
+  "judge": "Qwen3-32B",
+  "name1": "DALS-steps",
+  "name2": "FedIT",
+  "position_consistency_pct": 60.42,
+  "all": {
+    "n": 1200,
+    "win1": 274,
+    "win2": 195,
+    "tie": 731,
+    "win1_rate": 22.83,
+    "win2_rate": 16.25,
+    "tie_rate": 60.92,
+    "win1_excl_tie": 58.42,
+    "net_margin_pct": 6.58,
+    "p_value": 0.0003068534855471242
+  },
+  "high": {
+    "n": 600,
+    "win1": 149,
+    "win2": 135,
+    "tie": 316,
+    "win1_rate": 24.83,
+    "win2_rate": 22.5,
+    "tie_rate": 52.67,
+    "win1_excl_tie": 52.46,
+    "net_margin_pct": 2.33,
+    "p_value": 0.44052008045022384
+  },
+  "low": {
+    "n": 600,
+    "win1": 125,
+    "win2": 60,
+    "tie": 415,
+    "win1_rate": 20.83,
+    "win2_rate": 10.0,
+    "tie_rate": 69.17,
+    "win1_excl_tie": 67.57,
+    "net_margin_pct": 10.83,
+    "p_value": 2.011688546443953e-06
+  }
+}
+[DALS-cross vs FedIT] Loaded 1200 matched test pairs across 8 locales.
+  Pass 1 (DALS-cross=A, FedIT=B)...
+  sample raw outputs: ['VERDICT: A', 'VERDICT: B', 'VERDICT: B']
+  judged 8/1200 (2.4s, parse_fails=0)
+  judged 88/1200 (40.8s, parse_fails=0)
+  judged 168/1200 (70.6s, parse_fails=0)
+  judged 248/1200 (89.7s, parse_fails=0)
+  judged 328/1200 (111.4s, parse_fails=0)
+  judged 408/1200 (131.2s, parse_fails=0)
+  judged 488/1200 (175.8s, parse_fails=2)
+  judged 568/1200 (245.5s, parse_fails=2)
+  judged 648/1200 (283.1s, parse_fails=2)
+  judged 728/1200 (302.3s, parse_fails=2)
+  judged 808/1200 (347.7s, parse_fails=2)
+  judged 888/1200 (407.1s, parse_fails=2)
+  judged 968/1200 (481.6s, parse_fails=7)
+  judged 1048/1200 (556.1s, parse_fails=12)
+  judged 1128/1200 (590.5s, parse_fails=12)
+  judged 1200/1200 (609.1s, parse_fails=12)
+  Pass 2 (FedIT=A, DALS-cross=B)...
+  sample raw outputs: ['VERDICT: B', 'VERDICT: B', 'VERDICT: A']
+  judged 8/1200 (2.4s, parse_fails=0)
+  judged 88/1200 (40.7s, parse_fails=0)
+  judged 168/1200 (70.7s, parse_fails=0)
+  judged 248/1200 (89.8s, parse_fails=0)
+  judged 328/1200 (111.5s, parse_fails=0)
+  judged 408/1200 (131.4s, parse_fails=0)
+  judged 488/1200 (176.2s, parse_fails=2)
+  judged 568/1200 (245.4s, parse_fails=2)
+  judged 648/1200 (283.1s, parse_fails=2)
+  judged 728/1200 (302.3s, parse_fails=2)
+  judged 808/1200 (347.8s, parse_fails=2)
+  judged 888/1200 (407.1s, parse_fails=2)
+  judged 968/1200 (481.6s, parse_fails=7)
+  judged 1048/1200 (555.9s, parse_fails=12)
+  judged 1128/1200 (590.1s, parse_fails=12)
+  judged 1200/1200 (608.5s, parse_fails=12)
+{
+  "judge": "Qwen3-32B",
+  "name1": "DALS-cross",
+  "name2": "FedIT",
+  "position_consistency_pct": 57.0,
+  "all": {
+    "n": 1200,
+    "win1": 261,
+    "win2": 213,
+    "tie": 726,
+    "win1_rate": 21.75,
+    "win2_rate": 17.75,
+    "tie_rate": 60.5,
+    "win1_excl_tie": 55.06,
+    "net_margin_pct": 4.0,
+    "p_value": 0.030759128553022423
+  },
+  "high": {
+    "n": 600,
+    "win1": 138,
+    "win2": 145,
+    "tie": 317,
+    "win1_rate": 23.0,
+    "win2_rate": 24.17,
+    "tie_rate": 52.83,
+    "win1_excl_tie": 48.76,
+    "net_margin_pct": -1.17,
+    "p_value": 0.7214131574535902
+  },
+  "low": {
+    "n": 600,
+    "win1": 123,
+    "win2": 68,
+    "tie": 409,
+    "win1_rate": 20.5,
+    "win2_rate": 11.33,
+    "tie_rate": 68.17,
+    "win1_excl_tie": 64.4,
+    "net_margin_pct": 9.17,
+    "p_value": 8.411757648898618e-05
+  }
+}

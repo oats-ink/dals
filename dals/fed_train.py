@@ -270,9 +270,18 @@ def main() -> None:
     ap.add_argument("--server-lr", type=float, default=1.0)
     ap.add_argument("--server-momentum", type=float, default=0.0)
     ap.add_argument("--server-adam", action="store_true")
-    ap.add_argument("--personalize", choices=["none", "fedlfc", "mulaf", "fedsa", "pool"], default="none")
+    ap.add_argument("--personalize", choices=["none", "fedlfc", "mulaf", "fedsa", "pool", "ditto"], default="none")
+    ap.add_argument("--ditto-lambda", type=float, default=0.1,
+                    help="L2 regularization strength toward the global adapter for Ditto (Li et al., ICML 2021)")
+    ap.add_argument("--ditto-steps", type=int, default=0,
+                    help="personalized local steps per round for Ditto (0: same as --local-steps)")
     ap.add_argument("--pool-lambda", type=float, default=0.0)
     ap.add_argument("--pool-eb", action="store_true")
+    ap.add_argument("--pool-auto", choices=["none", "excess", "switch"], default="none",
+                    help="automatic small-data memorization guard for DALS residuals: "
+                         "excess subtracts the well-covered memorization floor (rho_seq - rho_cross on high-coverage "
+                         "languages) floored by cross-client SNR; switch falls back to unbiased cross-client SNR "
+                         "when well-covered languages' mean consecutive pooling share drops below 0.5")
     ap.add_argument("--pool-factor", choices=["a", "b", "ab"], default="a")
     ap.add_argument("--pool-myopic", action="store_true")
     ap.add_argument("--pool-cross", action="store_true")
@@ -650,7 +659,7 @@ def main() -> None:
     if args.personalize != "none":
         MODULE_KEYS.extend((f"{index}.{name}", m.scale) for (index, name, _), m in zip(mods, lora))
         run_personalized(out, args, model, tok, params, clients, client_locales, weights, encoded, rng, dev, test, log,
-                         device, numel, started, locales, alloc_steps)
+                         device, numel, started, locales, alloc_steps, proxy_all)
         return
     model.train()
     for rnd in range(1, args.rounds + 1):
@@ -942,8 +951,8 @@ FAMILY = {"en-US": "germanic", "de-DE": "germanic", "nl-NL": "germanic", "sv-SE"
 
 
 def run_personalized(out, args, model, tok, params, clients, client_locales, weights, encoded, rng, dev, test, log,
-                     device, numel, started, locales, alloc_steps=None):
-    """FedLFC / MuLA-F loop: every client starts from its family's (or its language's A and the global B) state."""
+                     device, numel, started, locales, alloc_steps=None, proxy_all=None):
+    """FedLFC / MuLA-F / FedSA-LoRA / Ditto / DALS-pool loop."""
     assert args.arm == "fedit", "the personalized baselines train both factors"
     init = [p.detach().clone() for p in params]
     is_a = [i % 2 == 1 for i in range(len(params))]  # params = [B_0, A_0, B_1, A_1, ...]
@@ -956,13 +965,24 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
         shared_a = [t.clone() for t in init]
         own_b = {c: [t.clone() for t in init] for c in range(len(clients))}
         group_of = {l: l for l in locales}
+    elif args.personalize == "ditto":
+        # Ditto (Li et al., ICML 2021): global FedAvg adapter + per-client L2-anchored personalized adapter v_k.
+        shared = [t.clone() for t in init]
+        own_v = {c: [t.clone() for t in init] for c in range(len(clients))}
+        group_of = {l: l for l in locales}
     elif args.personalize == "pool":
         shared = [t.clone() for t in init]  # global A and B
         in_res = [{"a": a_, "b": not a_, "ab": True}[args.pool_factor] for a_ in is_a]  # entries with a residual
         resid = {l: [torch.zeros_like(t) if in_res[i] else None for i, t in enumerate(init)] for l in locales}
         prev_dev, lam_trace, eb_sq = {}, [], {l: [0.0, 0.0, 0] for l in locales}  # running S, Q, pairs
-        if args.pool_cross:
+        if args.pool_cross or args.pool_auto != "none":
             args.pool_eb = True
+        high_anchors: set[str] = set()
+        if args.pool_auto != "none" and proxy_all:
+            mean_p = float(np.mean([proxy_all[l] for l in locales if l in proxy_all]))
+            high_anchors = {l for l in locales if l in proxy_all and proxy_all[l] <= mean_p}
+        if args.pool_auto != "none" and not high_anchors:
+            high_anchors = set(locales[: max(1, len(locales) // 2)])
 
         @torch.no_grad()
         def val_loss(loc_: str, cv: float, inc: dict | None = None) -> float:
@@ -1004,6 +1024,8 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
             return state[group_of[loc]]
         if args.personalize == "fedsa":
             return [shared_a[i] if is_a[i] else own_b[client][i] for i in range(len(params))]
+        if args.personalize == "ditto":
+            return shared if client is None else own_v[client]
         if args.personalize == "pool":
             return [shared[i] + resid[loc][i] if in_res[i] else shared[i] for i in range(len(params))]
         return [state[loc][i] if is_a[i] else shared_b[i] for i in range(len(params))]
@@ -1012,8 +1034,8 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
         total = correct = intent = 0.0
         by_locale, records = {}, []
         for loc, g in frame.groupby("locale"):
-            # FedSA: every client of the locale is evaluated with its own adapter and the scores are averaged.
-            owners = [c for c, l in enumerate(client_locales) if l == loc] if args.personalize == "fedsa" else [None]
+            # FedSA / Ditto: every client of the locale is evaluated with its own adapter and the scores are averaged.
+            owners = [c for c, l in enumerate(client_locales) if l == loc] if args.personalize in ("fedsa", "ditto") else [None]
             rs = []
             for c in owners:
                 with torch.no_grad():
@@ -1059,7 +1081,7 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
         losses = []
         for c in chosen:
             loc = client_locales[c]
-            start = [t.clone() for t in start_of(loc, int(c))]
+            start = [t.clone() for t in (shared if args.personalize == "ditto" else start_of(loc, int(c)))]
             others = []
             if args.personalize == "mulaf" and args.mulaf_orth > 0:
                 others = [[state[l][i] for i in range(len(params)) if is_a[i]] for l in locales if l != loc]
@@ -1102,8 +1124,35 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
                 losses.append(loss_sum)
             with torch.no_grad():
                 delta = [p.detach() - v for p, v in zip(params, start)]
-                if args.personalize == "pool" and args.pool_cross:
+                if args.personalize == "pool" and (args.pool_cross or args.pool_auto != "none"):
                     client_delta[int(c)] = {i: delta[i].clone() for i in range(len(params)) if in_res[i]}
+            if args.personalize == "ditto":
+                # Personalized step: v_k <- v_k - lr * grad(L_k(v_k) + (lambda / 2) ||v_k - w^t||^2)
+                n_ditto = args.ditto_steps if args.ditto_steps > 0 else n_local
+                steps_by_locale[loc] += n_ditto
+                with torch.no_grad():
+                    for p, v in zip(params, own_v[int(c)]):
+                        p.copy_(v)
+                d_opt = torch.optim.AdamW(params, lr=lr, weight_decay=0.0)
+                for _ in range(n_ditto):
+                    idx = rng.choice(pool_ids, size=min(args.batch_size, len(pool_ids)), replace=False)
+                    n_tok = sum(sum(1 for t in encoded[i][1] if t != -100) for i in idx)
+                    d_opt.zero_grad(set_to_none=True)
+                    for m0 in range(0, len(idx), args.micro_batch):
+                        batch = collate([encoded[i] for i in idx[m0 : m0 + args.micro_batch]], tok.pad_token_id, device)
+                        with torch.autocast("cuda", dtype=torch.bfloat16):
+                            logits = model(input_ids=batch["input_ids"], attention_mask=batch["attention_mask"]).logits
+                        loss = F.cross_entropy(logits[:, :-1].float().reshape(-1, logits.shape[-1]),
+                                               batch["labels"][:, 1:].reshape(-1), ignore_index=-100, reduction="sum") / n_tok
+                        loss.backward()
+                    if args.ditto_lambda > 0:
+                        reg = 0.5 * args.ditto_lambda * sum(((p - g) ** 2).sum() for p, g in zip(params, start))
+                        reg.backward()
+                    torch.nn.utils.clip_grad_norm_(params, 1.0)
+                    d_opt.step()
+                with torch.no_grad():
+                    for v, p in zip(own_v[int(c)], params):
+                        v.copy_(p.detach())
             w = float(weights[c])
             key_all = "__all__"
             if args.personalize == "fedsa":
@@ -1112,7 +1161,7 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
                         if not is_a[i]:
                             own_b[int(c)][i].copy_(p.detach())  # B stays on the client
             keys = {group_of[loc], key_all} if args.personalize in ("mulaf", "pool") else {group_of[loc]}
-            for key in ({key_all} if args.personalize == "fedsa" else keys):
+            for key in ({key_all} if args.personalize in ("fedsa", "ditto") else keys):
                 acc = sums.setdefault(key, [0.0, [torch.zeros_like(t) for t in delta]])
                 acc[0] += w
                 for a_, d_ in zip(acc[1], delta):
@@ -1125,7 +1174,7 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
                 for t, u in zip(shared, ubar):
                     t.add_(u)
                 lam_round, gate_round = {}, {}
-                if args.pool_cross:  # signal from pairs of different clients of the same language
+                if args.pool_cross or args.pool_auto != "none":  # signal from pairs of different clients of the same language
                     for c_, dl in client_delta.items():
                         loc_ = client_locales[c_]
                         e_ = {i: dl[i] - ubar[i] for i in dl}
@@ -1138,28 +1187,72 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
                                 st_[1] += 1
                         last_e[c_] = e_
                     client_delta.clear()
-                for key, (wsum, acc) in sums.items():
-                    dev_ = {i: acc[i] / wsum - ubar[i] for i in range(len(params)) if in_res[i]}
-                    lam = args.pool_lambda
-                    if args.pool_cross:
-                        st_ = cross_sq[key]
-                        lam = 1.0
-                        if st_[1]:
-                            sig = max(0.0, st_[0] / st_[1])
-                            snr = sig / max(st_[2] / st_[3] - sig, 1e-30)
-                            lam = 1.0 / (1.0 + horizon[key] * snr)
-                    elif args.pool_eb:
+                # Precompute consecutive updates for all sampled languages before applying auto-guard
+                devs_round = {key: {i: acc[i] / wsum - ubar[i] for i in range(len(params)) if in_res[i]}
+                              for key, (wsum, acc) in sums.items()}
+                if args.pool_eb and not args.pool_cross:
+                    for key, dev_ in devs_round.items():
                         prev = prev_dev.get(key)
-                        lam = 1.0
                         if prev is not None:
                             acc_ = eb_sq[key]
                             acc_[0] += sum(float((dev_[i] * prev[i]).sum()) for i in dev_)
                             acc_[1] += 0.5 * sum(float(dev_[i].pow(2).sum() + prev[i].pow(2).sum()) for i in dev_)
                             acc_[2] += 1
-                            sig = max(0.0, acc_[0] / acc_[2])
-                            snr = sig / max(acc_[1] / acc_[2] - sig, 1e-30)
-                            lam = 1.0 / (1.0 + horizon[key] * snr)
                         prev_dev[key] = dev_
+
+                def _snr_seq(l_: str) -> float | None:
+                    a_ = eb_sq[l_]
+                    if not a_[2]:
+                        return None
+                    sig = max(0.0, a_[0] / a_[2])
+                    return sig / max(a_[1] / a_[2] - sig, 1e-30)
+
+                def _snr_cross(l_: str) -> float | None:
+                    s_ = cross_sq[l_]
+                    if not s_[1]:
+                        return None
+                    sig = max(0.0, s_[0] / s_[1])
+                    return sig / max(s_[2] / s_[3] - sig, 1e-30)
+
+                auto_mem_floor = 0.0
+                auto_use_cross = False
+                if args.pool_auto == "excess":
+                    diffs = []
+                    for h_ in high_anchors:
+                        rs = _snr_seq(h_)
+                        if rs is not None:
+                            rc = _snr_cross(h_) or 0.0
+                            diffs.append(max(0.0, rs - rc))
+                    if diffs:
+                        auto_mem_floor = float(np.mean(diffs))
+                elif args.pool_auto == "switch":
+                    h_lams = []
+                    for h_ in high_anchors:
+                        rs = _snr_seq(h_)
+                        if rs is not None:
+                            h_lams.append(1.0 / (1.0 + horizon[h_] * rs))
+                    if h_lams and float(np.mean(h_lams)) < 0.5:
+                        auto_use_cross = True
+
+                for key, dev_ in devs_round.items():
+                    lam = args.pool_lambda
+                    if args.pool_cross:
+                        rc = _snr_cross(key)
+                        lam = 1.0 if rc is None else 1.0 / (1.0 + horizon[key] * rc)
+                    elif args.pool_auto == "excess":
+                        rs = _snr_seq(key)
+                        rc = _snr_cross(key) or 0.0
+                        if rs is None:
+                            lam = 1.0
+                        else:
+                            snr_g = max(rc, rs - auto_mem_floor)
+                            lam = 1.0 / (1.0 + horizon[key] * snr_g)
+                    elif args.pool_auto == "switch":
+                        snr_g = _snr_cross(key) if auto_use_cross else _snr_seq(key)
+                        lam = 1.0 if snr_g is None else 1.0 / (1.0 + horizon[key] * snr_g)
+                    elif args.pool_eb:
+                        rs = _snr_seq(key)
+                        lam = 1.0 if rs is None else 1.0 / (1.0 + horizon[key] * rs)
                     gate = 1.0
                     if args.pool_gate and args.pool_val > 0 and lam < 1.0:
                         inc = {i: (1.0 - lam) * d_ for i, d_ in dev_.items()}
@@ -1185,7 +1278,9 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
                                 resid[key][i].mul_(cstar)
                         cal_round[key] = round(cstar, 4)
                 lam_trace.append({"round": rnd, "lambda": lam_round} | ({"scale": cal_round} if cal_round else {})
-                                 | ({"gate": gate_round} if gate_round else {}))
+                                 | ({"gate": gate_round} if gate_round else {})
+                                 | ({"auto_mem_floor": round(auto_mem_floor, 5)} if args.pool_auto == "excess" else {})
+                                 | ({"auto_use_cross": auto_use_cross} if args.pool_auto == "switch" else {}))
                 sums = {}
             for key, (wsum, acc) in sums.items():
                 if args.personalize == "fedlfc":
@@ -1195,6 +1290,9 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
                     for i, (t, d_) in enumerate(zip(shared_a, acc)):
                         if is_a[i]:
                             t.add_(d_ / wsum)
+                elif args.personalize == "ditto":
+                    for t, d_ in zip(shared, acc):
+                        t.add_(d_ / wsum)
                 elif key == "__all__":
                     for i, (t, d_) in enumerate(zip(shared_b, acc)):
                         if not is_a[i]:
@@ -1283,6 +1381,10 @@ def run_personalized(out, args, model, tok, params, clients, client_locales, wei
         if args.pool_cross:
             result["pool_snr"] = {l: (max(0.0, v[0] / v[1]) / max(v[2] / v[3] - max(0.0, v[0] / v[1]), 1e-30) if v[1] else None)
                                   for l, v in cross_sq.items()}
+        elif args.pool_auto != "none":
+            result["pool_snr_cross"] = {l: (max(0.0, v[0] / v[1]) / max(v[2] / v[3] - max(0.0, v[0] / v[1]), 1e-30) if v[1] else None)
+                                        for l, v in cross_sq.items()}
+            result["pool_auto"] = args.pool_auto
         result["resid_norm"] = {l: float(sum(t.pow(2).sum() for t in r if t is not None) ** 0.5) for l, r in resid.items()}
     result["seconds"] = time.time() - started
     (out / "result.json").write_text(json.dumps(result, indent=1))

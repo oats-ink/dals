@@ -1,0 +1,12 @@
+CMD: /opt/miniconda3/bin/python -m dals.fed_train --model models/Qwen2.5-1.5B --data-dir data/massive-1.0/data --task massive --locales zh-CN,en-US,ja-JP,ru-RU,fr-FR,id-ID,th-TH,de-DE,hi-IN,fi-FI,ta-IN,sw-KE,mn-MN,my-MM,cy-GB,am-ET --clients-per-locale 2 --sample 12 --rounds 50 --local-steps 20 --low-coverage-steps 54 --batch-size 16 --micro-batch 8 --lr 3e-3 --max-length 256 --rank 8 --alpha 16 --dev-per-locale 32 --train-per-locale 5757 --test-per-locale 500 --eval-every 10 --eval-batch 128 --max-new-tokens 128 --proxies results/proxies_1p5b.jsonl --arm fedit --personalize pool --pool-eb --seed 361 --out <REPO_ROOT>/runs/boost/wave7_polish/lang16_poolEBl54cov_seed361
+
+<REPO_ROOT>/dals/fed_train.py:362: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  train = train.groupby("locale", group_keys=False).apply(
+<REPO_ROOT>/dals/fed_train.py:366: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  .apply(lambda g: g.sample(n=min(args.dev_per_locale, len(g)), random_state=20261028))
+<REPO_ROOT>/dals/fed_train.py:370: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  test = test.groupby("locale", group_keys=False).apply(
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"event": "training_start", "clients": 32, "numel": 1089536, "k_up": 1089536, "time": "14:05:27"}
+{"personalize": "pool", "dev": 0.458984375, "test": 0.540875}
+[W1226 15:46:10.407897403 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

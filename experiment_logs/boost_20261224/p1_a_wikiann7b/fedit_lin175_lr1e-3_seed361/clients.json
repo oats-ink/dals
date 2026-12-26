@@ -1,0 +1,146 @@
+[
+ {
+  "client": 0,
+  "locale": "en-US",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 1,
+  "locale": "en-US",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 2,
+  "locale": "de-DE",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "de-DE": 1.0
+  }
+ },
+ {
+  "client": 3,
+  "locale": "de-DE",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "de-DE": 1.0
+  }
+ },
+ {
+  "client": 4,
+  "locale": "zh-CN",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "zh-CN": 1.0
+  }
+ },
+ {
+  "client": 5,
+  "locale": "zh-CN",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "zh-CN": 1.0
+  }
+ },
+ {
+  "client": 6,
+  "locale": "id-ID",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 7,
+  "locale": "id-ID",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 8,
+  "locale": "cy-GB",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "cy-GB": 1.0
+  }
+ },
+ {
+  "client": 9,
+  "locale": "cy-GB",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "cy-GB": 1.0
+  }
+ },
+ {
+  "client": 10,
+  "locale": "ta-IN",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ta-IN": 1.0
+  }
+ },
+ {
+  "client": 11,
+  "locale": "ta-IN",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ta-IN": 1.0
+  }
+ },
+ {
+  "client": 12,
+  "locale": "ml-IN",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ml-IN": 1.0
+  }
+ },
+ {
+  "client": 13,
+  "locale": "ml-IN",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ml-IN": 1.0
+  }
+ },
+ {
+  "client": 14,
+  "locale": "hy-AM",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "hy-AM": 1.0
+  }
+ },
+ {
+  "client": 15,
+  "locale": "hy-AM",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "hy-AM": 1.0
+  }
+ }
+]

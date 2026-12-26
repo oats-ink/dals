@@ -1,0 +1,10 @@
+CMD: /opt/miniconda3/bin/python -m dals.fed_train --model models/Qwen2.5-1.5B --data-dir data/aya_dataset/data --task aya --locales en-US,ja-JP,pt-PT,vi-VN,ms-MY,tr-TR,te-IN,ta-IN --clients-per-locale 2 --sample 6 --rounds 50 --local-steps 20 --batch-size 8 --micro-batch 8 --lr 3e-3 --max-length 512 --rank 8 --alpha 16 --dev-per-locale 32 --train-per-locale 500 --eval-every 25 --eval-batch 128 --max-new-tokens 256 --proxies results/proxies_1p5b.jsonl --arm fedit --seed 361 --out <REPO_ROOT>/runs/boost/p0_a_aya_sweep/aya_n500_auto_switch_lr3e-3_seed361 --alloc-budget 1.75 --alloc-floor 20 --alloc-alpha 1.0 --personalize pool --pool-auto switch
+
+<REPO_ROOT>/dals/fed_train.py:362: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  train = train.groupby("locale", group_keys=False).apply(
+<REPO_ROOT>/dals/fed_train.py:366: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  .apply(lambda g: g.sample(n=min(args.dev_per_locale, len(g)), random_state=20261028))
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"event": "training_start", "clients": 16, "numel": 1089536, "k_up": 1089536, "time": "06:04:52"}
+{"personalize": "pool", "dev": -1.757159964468007, "test": -1.6553422952187238}
+[W1226 07:10:37.601387443 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

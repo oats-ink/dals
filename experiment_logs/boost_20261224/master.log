@@ -1,0 +1,260 @@
+[2026-12-24 18:02:21] Starting boost suite waves=[1, 2, 3, 4, 5, 6]
+[2026-12-24 18:02:21] === WAVE 1 (P0-A1): Aya & Aya 1k Bidirectional LLM-as-a-Judge ===
+[2026-12-24 18:02:21] START: aya_judge_qwen32b
+[2026-12-24 20:35:28] DONE [OK] (153.1m): aya_judge_qwen32b
+[2026-12-24 20:35:28] START: aya_judge_gemma12b
+[2026-12-24 21:29:07] DONE [OK] (53.7m): aya_judge_gemma12b
+[2026-12-24 21:29:07] === WAVE 2 (P0-B): MASSIVE 1.5B Full DALS (B=1.0), q-FFL, Ditto ===
+[2026-12-24 21:29:07] START: dals_B10_f5_s361
+[2026-12-24 21:29:08] START: dals_B10_f10_s361[2026-12-24 21:29:08] START: dals_B14_s361
+
+[2026-12-24 21:29:08] START: dals_B10_f5_s362
+[2026-12-24 22:23:07] DONE [OK] (54.0m): dals_B10_f5_s362
+[2026-12-24 22:23:07] START: dals_B10_f10_s362
+[2026-12-24 22:24:43] DONE [OK] (55.6m): dals_B10_f10_s361
+[2026-12-24 22:24:43] START: dals_B14_s362
+[2026-12-24 22:25:17] DONE [OK] (56.2m): dals_B10_f5_s361
+[2026-12-24 22:25:17] START: dals_B10_f5_s363
+[2026-12-24 22:42:05] DONE [OK] (73.0m): dals_B14_s361
+[2026-12-24 22:42:05] START: dals_B10_f10_s363
+[2026-12-24 23:13:18] DONE [OK] (50.2m): dals_B10_f10_s362
+[2026-12-24 23:13:18] START: dals_B14_s363
+[2026-12-24 23:19:36] DONE [OK] (54.3m): dals_B10_f5_s363
+[2026-12-24 23:19:36] START: qffl_q0.1_s361
+[2026-12-24 23:31:45] DONE [OK] (67.0m): dals_B14_s362
+[2026-12-24 23:31:45] START: qffl_q1.0_s361
+[2026-12-24 23:37:38] DONE [OK] (55.5m): dals_B10_f10_s363
+[2026-12-24 23:37:38] START: qffl_q2.0_s361
+[2026-12-25 00:08:34] DONE [OK] (49.0m): qffl_q0.1_s361
+[2026-12-25 00:08:34] START: ditto2x_lam0.01_s361
+[2026-12-25 00:20:45] DONE [OK] (49.0m): qffl_q1.0_s361
+[2026-12-25 00:20:45] START: ditto1x_lam0.01_s361
+[2026-12-25 00:26:17] DONE [OK] (73.0m): dals_B14_s363
+[2026-12-25 00:26:17] START: ditto2x_lam0.1_s361
+[2026-12-25 00:26:54] DONE [OK] (49.3m): qffl_q2.0_s361
+[2026-12-25 00:26:54] START: ditto1x_lam0.1_s361
+[2026-12-25 01:19:35] DONE [OK] (58.8m): ditto1x_lam0.01_s361
+[2026-12-25 01:19:35] START: ditto2x_lam1.0_s361
+[2026-12-25 01:26:07] DONE [OK] (59.2m): ditto1x_lam0.1_s361
+[2026-12-25 01:26:07] START: ditto1x_lam1.0_s361
+[2026-12-25 01:49:16] DONE [OK] (100.7m): ditto2x_lam0.01_s361
+[2026-12-25 02:02:09] DONE [OK] (95.9m): ditto2x_lam0.1_s361
+[2026-12-25 02:11:51] DONE [OK] (45.7m): ditto1x_lam1.0_s361
+[2026-12-25 02:24:30] DONE [OK] (64.9m): ditto2x_lam1.0_s361
+[2026-12-25 02:24:30]   dev selection candidate 0.1: dev_acc=0.4688
+[2026-12-25 02:24:30]   dev selection candidate 1.0: dev_acc=0.4902
+[2026-12-25 02:24:30]   dev selection candidate 2.0: dev_acc=0.4805
+[2026-12-25 02:24:30]   => SELECTED by dev: 1.0 (dev_acc=0.4902)
+[2026-12-25 02:24:30]   dev selection candidate 0.01: dev_acc=0.4404
+[2026-12-25 02:24:30]   dev selection candidate 0.1: dev_acc=0.4658
+[2026-12-25 02:24:30]   dev selection candidate 1.0: dev_acc=0.4688
+[2026-12-25 02:24:30]   => SELECTED by dev: 1.0 (dev_acc=0.4688)
+[2026-12-25 02:24:30]   dev selection candidate 0.01: dev_acc=0.4072
+[2026-12-25 02:24:30]   dev selection candidate 0.1: dev_acc=0.4219
+[2026-12-25 02:24:30]   dev selection candidate 1.0: dev_acc=0.4111
+[2026-12-25 02:24:30]   => SELECTED by dev: 0.1 (dev_acc=0.4219)
+[2026-12-25 02:24:30] START: qffl_q1.0_s362
+[2026-12-25 02:24:30] START: ditto2x_lam1.0_s362[2026-12-25 02:24:30] START: ditto1x_lam0.1_s362
+
+[2026-12-25 02:24:30] START: qffl_q1.0_s363
+[2026-12-25 03:13:39] DONE [OK] (49.2m): qffl_q1.0_s363
+[2026-12-25 03:13:39] START: ditto2x_lam1.0_s363
+[2026-12-25 03:14:32] DONE [OK] (50.0m): qffl_q1.0_s362
+[2026-12-25 03:14:32] START: ditto1x_lam0.1_s363
+[2026-12-25 03:24:35] DONE [OK] (60.1m): ditto1x_lam0.1_s362
+[2026-12-25 03:55:39] DONE [OK] (91.2m): ditto2x_lam1.0_s362
+[2026-12-25 03:59:23] DONE [OK] (44.9m): ditto1x_lam0.1_s363
+[2026-12-25 04:14:23] DONE [OK] (60.7m): ditto2x_lam1.0_s363
+[2026-12-25 04:14:23] === WAVE 3 (P0-A2): Aya 1k Auto-Guard + MASSIVE Zero-Regression Sanity Check ===
+[2026-12-25 04:14:23] START: aya1k_auto_switch_s361
+[2026-12-25 04:14:23] START: aya1k_auto_excess_s361
+[2026-12-25 04:14:23] START: aya1k_auto_switch_s362
+[2026-12-25 04:14:23] START: aya1k_auto_excess_s362
+[2026-12-25 04:14:47] DONE [FAIL(rc=1)] (0.4m): aya1k_auto_excess_s361
+[2026-12-25 04:14:47] START: aya1k_poolX_s362
+[2026-12-25 04:15:02] DONE [FAIL(rc=1)] (0.3m): aya1k_poolX_s362
+[2026-12-25 04:15:02] START: aya3600_auto_switch_s361
+[2026-12-25 04:15:12] DONE [FAIL(rc=1)] (0.2m): aya3600_auto_switch_s361
+[2026-12-25 04:15:12] START: aya3600_auto_switch_s362
+[2026-12-25 04:15:21] DONE [FAIL(rc=1)] (0.2m): aya3600_auto_switch_s362
+[2026-12-25 04:15:21] START: massive_auto_switch_s361
+[2026-12-25 04:15:32] DONE [FAIL(rc=1)] (0.2m): massive_auto_switch_s361
+[2026-12-25 04:15:32] START: massive_auto_switch_s362
+[2026-12-25 04:15:43] DONE [FAIL(rc=1)] (0.2m): massive_auto_switch_s362
+[2026-12-25 04:15:43] START: massive_auto_switch_s363
+[2026-12-25 04:15:53] DONE [FAIL(rc=1)] (0.2m): massive_auto_switch_s363
+[2026-12-25 05:54:33] DONE [OK] (100.2m): aya1k_auto_switch_s361
+[2026-12-25 05:55:23] DONE [OK] (101.0m): aya1k_auto_switch_s362
+[2026-12-25 05:55:38] DONE [OK] (101.2m): aya1k_auto_excess_s362
+[2026-12-25 05:55:38] === WAVE 4 (P1-B): Capped-Step DALS (s_max=40, 45) + Table 6 Missing Seeds (362, 363) ===
+[2026-12-25 05:55:38] START: dals_cap40_s361
+[2026-12-25 05:55:38] START: dals_cap40_s362
+[2026-12-25 05:55:38] START: dals_cap40_s363
+[2026-12-25 05:55:38] START: dals_cap45_s361
+[2026-12-25 07:18:26] DONE [OK] (82.8m): dals_cap45_s361
+[2026-12-25 07:18:26] START: dals_cap45_s362
+[2026-12-25 07:19:38] DONE [OK] (84.0m): dals_cap40_s363
+[2026-12-25 07:19:38] START: dals_cap45_s363
+[2026-12-25 07:21:00] DONE [OK] (85.4m): dals_cap40_s362
+[2026-12-25 07:21:00] START: tab6_pool0lin175_s362
+[2026-12-25 07:21:34] DONE [OK] (85.9m): dals_cap40_s361
+[2026-12-25 07:21:34] START: tab6_poolEBmyolin175_s362
+[2026-12-25 07:24:07] DONE [FAIL(rc=1)] (2.6m): tab6_poolEBmyolin175_s362
+[2026-12-25 07:24:07] START: tab6_poolEBblin175_s362
+[2026-12-25 07:26:41] DONE [FAIL(rc=1)] (2.6m): tab6_poolEBblin175_s362
+[2026-12-25 07:26:41] START: tab6_poolEBablin175_s362
+[2026-12-25 07:29:18] DONE [FAIL(rc=1)] (2.6m): tab6_poolEBablin175_s362
+[2026-12-25 07:29:18] START: tab6_pool0lin175_s363
+[2026-12-25 07:30:06] DONE [FAIL(rc=1)] (0.8m): tab6_pool0lin175_s363
+[2026-12-25 07:30:06] START: tab6_poolEBmyolin175_s363
+[2026-12-25 07:30:54] DONE [FAIL(rc=1)] (0.8m): tab6_poolEBmyolin175_s363
+[2026-12-25 07:30:54] START: tab6_poolEBblin175_s363
+[2026-12-25 07:31:40] DONE [FAIL(rc=1)] (0.8m): tab6_poolEBblin175_s363
+[2026-12-25 07:31:40] START: tab6_poolEBablin175_s363
+[2026-12-25 07:32:29] DONE [FAIL(rc=1)] (0.8m): tab6_poolEBablin175_s363
+[2026-12-25 08:25:06] DONE [OK] (64.1m): tab6_pool0lin175_s362
+[2026-12-25 08:25:42] DONE [OK] (66.1m): dals_cap45_s363
+[2026-12-25 08:25:43] DONE [OK] (67.3m): dals_cap45_s362
+[2026-12-25 08:25:43] === WAVE 5 (P1-A): Cross-Scale x Cross-Task Qwen2.5-7B on WikiANN ===
+[2026-12-25 08:25:43] START: wiki7b_base_lr1e-3_s361
+[2026-12-25 08:25:43] START: wiki7b_base_lr3e-3_s361
+[2026-12-25 09:45:21] DONE [OK] (79.6m): wiki7b_base_lr1e-3_s361
+[2026-12-25 09:45:21] START: wiki7b_l35all_lr1e-3_s361
+[2026-12-25 09:45:23] DONE [OK] (79.7m): wiki7b_base_lr3e-3_s361
+[2026-12-25 09:45:23] START: wiki7b_l35all_lr3e-3_s361
+[2026-12-25 10:16:24] Handoff watcher waiting for running WikiANN-7B children 1427243 & 1427306...
+[2026-12-25 11:59:45] Children finished. Replacing old orchestrator 1340009 with OOM-safe waves=3,4,5,6...
+[2026-12-25 11:59:47] Starting boost suite waves=[3, 4, 5, 6]
+[2026-12-25 11:59:47] === WAVE 3 (P0-A2): Aya 1k Auto-Guard + MASSIVE Zero-Regression Sanity Check ===
+[2026-12-25 11:59:47] Skipping 3/10 already-completed jobs in this batch.
+[2026-12-25 11:59:47] START: aya1k_poolX_s362
+[2026-12-25 11:59:47] START: aya1k_auto_excess_s361
+[2026-12-25 13:06:56] DONE [OK] (67.1m): aya1k_poolX_s362
+[2026-12-25 13:06:56] START: aya3600_auto_switch_s361
+[2026-12-25 13:07:02] DONE [OK] (67.2m): aya1k_auto_excess_s361
+[2026-12-25 13:07:02] START: aya3600_auto_switch_s362
+[2026-12-25 14:13:48] DONE [OK] (66.9m): aya3600_auto_switch_s361
+[2026-12-25 14:13:48] START: massive_auto_switch_s361
+[2026-12-25 14:14:32] DONE [OK] (67.5m): aya3600_auto_switch_s362
+[2026-12-25 14:14:32] START: massive_auto_switch_s362
+[2026-12-25 14:58:05] DONE [OK] (44.3m): massive_auto_switch_s361
+[2026-12-25 14:58:05] START: massive_auto_switch_s363
+[2026-12-25 14:58:08] DONE [OK] (43.6m): massive_auto_switch_s362
+[2026-12-25 15:30:10] DONE [OK] (32.1m): massive_auto_switch_s363
+[2026-12-25 15:30:10] === WAVE 4 (P1-B): Capped-Step DALS (s_max=40, 45) + Table 6 Missing Seeds (362, 363) ===
+[2026-12-25 15:30:10] Skipping 7/14 already-completed jobs in this batch.
+[2026-12-25 15:30:10] START: tab6_poolEBblin175_s362
+[2026-12-25 15:30:10] START: tab6_poolEBmyolin175_s362
+[2026-12-25 16:13:37] DONE [OK] (43.5m): tab6_poolEBmyolin175_s362
+[2026-12-25 16:13:37] START: tab6_poolEBablin175_s362
+[2026-12-25 16:13:46] DONE [OK] (43.6m): tab6_poolEBblin175_s362
+[2026-12-25 16:13:46] START: tab6_pool0lin175_s363
+[2026-12-25 16:56:57] DONE [OK] (43.3m): tab6_poolEBablin175_s362
+[2026-12-25 16:56:58] START: tab6_poolEBmyolin175_s363
+[2026-12-25 16:59:08] DONE [OK] (45.4m): tab6_pool0lin175_s363
+[2026-12-25 16:59:08] START: tab6_poolEBblin175_s363
+[2026-12-25 17:42:35] DONE [OK] (45.6m): tab6_poolEBmyolin175_s363
+[2026-12-25 17:42:35] START: tab6_poolEBablin175_s363
+[2026-12-25 17:44:28] DONE [OK] (45.3m): tab6_poolEBblin175_s363
+[2026-12-25 18:14:32] DONE [OK] (31.9m): tab6_poolEBablin175_s363
+[2026-12-25 18:14:32] === WAVE 5 (P1-A): Cross-Scale x Cross-Task Qwen2.5-7B on WikiANN ===
+[2026-12-25 18:14:32] Skipping 4/10 already-completed jobs in this batch.
+[2026-12-25 18:14:32] START: wiki7b_mulaf_lr1e-3_s361
+[2026-12-25 18:14:32] START: wiki7b_mulaf_lr3e-3_s361
+[2026-12-25 19:32:44] DONE [OK] (78.2m): wiki7b_mulaf_lr3e-3_s361
+[2026-12-25 19:32:44] START: wiki7b_lin175_lr1e-3_s361
+[2026-12-25 19:32:50] DONE [OK] (78.3m): wiki7b_mulaf_lr1e-3_s361
+[2026-12-25 19:32:50] START: wiki7b_lin175_lr3e-3_s361
+[2026-12-25 22:03:06] DONE [OK] (150.4m): wiki7b_lin175_lr1e-3_s361
+[2026-12-25 22:03:06] START: wiki7b_poolEBlin175_lr1e-3_s361
+[2026-12-25 22:03:37] DONE [OK] (150.8m): wiki7b_lin175_lr3e-3_s361
+[2026-12-25 22:03:37] START: wiki7b_poolEBlin175_lr3e-3_s361
+[2026-12-26 00:33:14] DONE [OK] (150.1m): wiki7b_poolEBlin175_lr1e-3_s361
+[2026-12-26 00:33:58] DONE [OK] (150.4m): wiki7b_poolEBlin175_lr3e-3_s361
+[2026-12-26 00:33:58]   dev selection candidate 1e-3: dev_acc=0.8586
+[2026-12-26 00:33:58]   dev selection candidate 3e-3: dev_acc=0.8515
+[2026-12-26 00:33:58]   => SELECTED by dev: 1e-3 (dev_acc=0.8586)
+[2026-12-26 00:33:58]   dev selection candidate 1e-3: dev_acc=0.8440
+[2026-12-26 00:33:58]   dev selection candidate 3e-3: dev_acc=0.8803
+[2026-12-26 00:33:58]   => SELECTED by dev: 3e-3 (dev_acc=0.8803)
+[2026-12-26 00:33:58]   dev selection candidate 1e-3: dev_acc=0.8674
+[2026-12-26 00:33:58]   dev selection candidate 3e-3: dev_acc=0.8375
+[2026-12-26 00:33:58]   => SELECTED by dev: 1e-3 (dev_acc=0.8674)
+[2026-12-26 00:33:58]   dev selection candidate 1e-3: dev_acc=0.8623
+[2026-12-26 00:33:58]   dev selection candidate 3e-3: dev_acc=0.8647
+[2026-12-26 00:33:58]   => SELECTED by dev: 3e-3 (dev_acc=0.8647)
+[2026-12-26 00:33:58]   dev selection candidate 1e-3: dev_acc=0.8692
+[2026-12-26 00:33:58]   dev selection candidate 3e-3: dev_acc=0.8773
+[2026-12-26 00:33:58]   => SELECTED by dev: 3e-3 (dev_acc=0.8773)
+[2026-12-26 00:33:58] START: wiki7b_base_lr1e-3_s362
+[2026-12-26 00:33:58] START: wiki7b_l35all_lr3e-3_s362
+[2026-12-26 01:54:29] DONE [OK] (80.5m): wiki7b_base_lr1e-3_s362
+[2026-12-26 01:54:29] START: wiki7b_mulaf_lr1e-3_s362
+[2026-12-26 02:47:50] DONE [OK] (133.9m): wiki7b_l35all_lr3e-3_s362
+[2026-12-26 02:47:50] START: wiki7b_lin175_lr3e-3_s362
+[2026-12-26 03:14:32] DONE [OK] (80.0m): wiki7b_mulaf_lr1e-3_s362
+[2026-12-26 03:14:32] START: wiki7b_poolEBlin175_lr3e-3_s362
+[2026-12-26 05:11:20] DONE [OK] (143.5m): wiki7b_lin175_lr3e-3_s362
+[2026-12-26 05:24:24] DONE [OK] (129.9m): wiki7b_poolEBlin175_lr3e-3_s362
+[2026-12-26 05:24:24] === WAVE 6 (P0-A3): Controlled Aya Data-Size Sweep (500 / 1000 / 2000 on Aya-3.6k locales) ===
+[2026-12-26 05:24:24] START: aya_n500_base_s361
+[2026-12-26 05:24:24] START: aya_n500_poolEB_s361
+[2026-12-26 06:04:41] DONE [OK] (40.3m): aya_n500_base_s361
+[2026-12-26 06:04:41] START: aya_n500_auto_switch_s361
+[2026-12-26 06:30:10] DONE [OK] (65.8m): aya_n500_poolEB_s361
+[2026-12-26 06:30:10] START: aya_n1000_base_s361
+[2026-12-26 07:09:26] DONE [OK] (39.3m): aya_n1000_base_s361
+[2026-12-26 07:09:26] START: aya_n1000_poolEB_s361
+[2026-12-26 07:10:37] DONE [OK] (65.9m): aya_n500_auto_switch_s361
+[2026-12-26 07:10:37] START: aya_n1000_auto_switch_s361
+[2026-12-26 08:15:06] DONE [OK] (65.7m): aya_n1000_poolEB_s361
+[2026-12-26 08:15:06] START: aya_n2000_base_s361
+[2026-12-26 08:17:11] DONE [OK] (66.6m): aya_n1000_auto_switch_s361
+[2026-12-26 08:17:11] START: aya_n2000_poolEB_s361
+[2026-12-26 08:54:41] DONE [OK] (39.6m): aya_n2000_base_s361
+[2026-12-26 08:54:41] START: aya_n2000_auto_switch_s361
+[2026-12-26 09:22:48] DONE [OK] (65.6m): aya_n2000_poolEB_s361
+[2026-12-26 09:42:22] DONE [OK] (47.7m): aya_n2000_auto_switch_s361
+[2026-12-26 09:42:22] START: aya_n500_base_s362
+[2026-12-26 09:42:22] START: aya_n500_poolEB_s362
+[2026-12-26 10:23:19] DONE [OK] (40.9m): aya_n500_base_s362
+[2026-12-26 10:23:19] START: aya_n500_auto_switch_s362
+[2026-12-26 10:48:48] DONE [OK] (66.4m): aya_n500_poolEB_s362
+[2026-12-26 10:48:48] START: aya_n1000_base_s362
+[2026-12-26 11:28:19] DONE [OK] (39.5m): aya_n1000_base_s362
+[2026-12-26 11:28:19] START: aya_n1000_poolEB_s362
+[2026-12-26 11:30:01] DONE [OK] (66.7m): aya_n500_auto_switch_s362
+[2026-12-26 11:30:01] START: aya_n1000_auto_switch_s362
+[2026-12-26 12:35:12] DONE [OK] (66.9m): aya_n1000_poolEB_s362
+[2026-12-26 12:35:12] START: aya_n2000_base_s362
+[2026-12-26 12:38:06] DONE [OK] (68.1m): aya_n1000_auto_switch_s362
+[2026-12-26 12:38:06] START: aya_n2000_poolEB_s362
+[2026-12-26 13:15:29] DONE [OK] (40.3m): aya_n2000_base_s362
+[2026-12-26 13:15:29] START: aya_n2000_auto_switch_s362
+[2026-12-26 13:44:41] DONE [OK] (66.6m): aya_n2000_poolEB_s362
+[2026-12-26 14:04:06] DONE [OK] (48.6m): aya_n2000_auto_switch_s362
+[2026-12-26 14:04:06] ALL REQUESTED WAVES COMPLETE in 26.07h
+[2026-12-26 14:05:00] === WAVE 7: Main-Conference Targeted Polish Ablations ===
+[2026-12-26 14:05:00] START: lang16_poolEBl54cov_s361
+[2026-12-26 14:05:00] START: lang16_poolEBl54cov_s362
+[2026-12-26 15:46:04] DONE [OK] (101.1m): lang16_poolEBl54cov_s362
+[2026-12-26 15:46:04] START: lang16_poolEBl54cov_s363
+[2026-12-26 15:46:11] DONE [OK] (101.2m): lang16_poolEBl54cov_s361
+[2026-12-26 15:46:11] START: wikiann_auto_switch_s361
+[2026-12-26 16:40:13] DONE [OK] (54.0m): wikiann_auto_switch_s361
+[2026-12-26 16:40:13] START: wikiann_auto_switch_s362
+[2026-12-26 17:25:00] DONE [OK] (98.9m): lang16_poolEBl54cov_s363
+[2026-12-26 17:25:00] START: massive500_base_s361
+[2026-12-26 17:32:44] DONE [OK] (52.5m): wikiann_auto_switch_s362
+[2026-12-26 17:32:44] START: massive500_poolEB_s361
+[2026-12-26 17:55:55] DONE [OK] (30.9m): massive500_base_s361
+[2026-12-26 17:55:55] START: massive500_auto_switch_s361
+[2026-12-26 18:22:17] DONE [OK] (49.6m): massive500_poolEB_s361
+[2026-12-26 18:22:17] START: massive500_base_s362
+[2026-12-26 18:40:28] DONE [OK] (44.6m): massive500_auto_switch_s361
+[2026-12-26 18:40:28] START: massive500_poolEB_s362
+[2026-12-26 18:48:01] DONE [OK] (25.7m): massive500_base_s362
+[2026-12-26 18:48:01] START: massive500_auto_switch_s362
+[2026-12-26 19:23:32] DONE [OK] (43.1m): massive500_poolEB_s362
+[2026-12-26 19:29:03] DONE [OK] (41.0m): massive500_auto_switch_s362
+[2026-12-26 19:29:03] === WAVE 7 COMPLETE ===

@@ -1,0 +1,15 @@
+CMD: /opt/miniconda3/bin/python -m dals.fed_train --model models/Qwen2.5-7B --data-dir data/wikiann --task wikiann --locales en-US,de-DE,zh-CN,id-ID,cy-GB,ta-IN,ml-IN,hy-AM --clients-per-locale 2 --sample 6 --rounds 50 --local-steps 20 --batch-size 16 --micro-batch 8 --lr 3e-3 --max-length 256 --rank 8 --alpha 16 --dev-per-locale 64 --train-per-locale 5000 --test-per-locale 500 --eval-every 25 --eval-batch 64 --max-new-tokens 96 --proxies results/proxies_7b.jsonl --arm fedit --seed 362 --out <REPO_ROOT>/runs/boost/p1_a_wikiann7b/fedit_lin175_lr3e-3_seed362 --alloc-budget 1.75 --alloc-floor 20 --alloc-alpha 1.0
+
+<REPO_ROOT>/dals/fed_train.py:362: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  train = train.groupby("locale", group_keys=False).apply(
+<REPO_ROOT>/dals/fed_train.py:366: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  .apply(lambda g: g.sample(n=min(args.dev_per_locale, len(g)), random_state=20261028))
+<REPO_ROOT>/dals/fed_train.py:370: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  test = test.groupby("locale", group_keys=False).apply(
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 109.67it/s]
+{"event": "training_start", "clients": 16, "numel": 2523136, "k_up": 2523136, "time": "02:48:09"}
+{"arm": "fedit", "lr": 0.003, "dev": 0.8679617873313894, "test": 0.8485608100655654}
+[W1226 05:11:20.046667579 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

@@ -1,0 +1,66 @@
+[
+ {
+  "run1": "<REPO_ROOT>/aya_saved/runs/fed_aya2_20261030/fedit_poolEBlin175_lr3e-3_seed361/result.json",
+  "run2": "<REPO_ROOT>/aya_saved/runs/fed_aya2_20261030/fedit_base_lr3e-3_seed361/result.json",
+  "name1": "DALS",
+  "name2": "FedIT",
+  "low_locales": "ms-MY,tr-TR,te-IN,ta-IN",
+  "out": "<REPO_ROOT>/runs/boost/aya_judge/aya3600_dals_vs_fedit_s361_gemma12b.json"
+ },
+ {
+  "run1": "<REPO_ROOT>/aya_saved/runs/fed_aya2_20261030/fedit_poolEBlin175_lr3e-3_seed362/result.json",
+  "run2": "<REPO_ROOT>/aya_saved/runs/fed_aya2_20261030/fedit_base_lr3e-3_seed362/result.json",
+  "name1": "DALS",
+  "name2": "FedIT",
+  "low_locales": "ms-MY,tr-TR,te-IN,ta-IN",
+  "out": "<REPO_ROOT>/runs/boost/aya_judge/aya3600_dals_vs_fedit_s362_gemma12b.json"
+ },
+ {
+  "run1": "<REPO_ROOT>/aya_saved/runs/fed_aya2_20261030/fedit_poolEBlin175_lr3e-3_seed361/result.json",
+  "run2": "<REPO_ROOT>/aya_saved/runs/fed_aya2_20261030/fedit_l35all_lr3e-3_seed361/result.json",
+  "name1": "DALS",
+  "name2": "Uniform35",
+  "low_locales": "ms-MY,tr-TR,te-IN,ta-IN",
+  "out": "<REPO_ROOT>/runs/boost/aya_judge/aya3600_dals_vs_l35all_s361_gemma12b.json"
+ },
+ {
+  "run1": "<REPO_ROOT>/aya_saved/runs/fed_aya2_20261030/fedit_poolEBlin175_lr3e-3_seed362/result.json",
+  "run2": "<REPO_ROOT>/aya_saved/runs/fed_aya2_20261030/fedit_l35all_lr3e-3_seed362/result.json",
+  "name1": "DALS",
+  "name2": "Uniform35",
+  "low_locales": "ms-MY,tr-TR,te-IN,ta-IN",
+  "out": "<REPO_ROOT>/runs/boost/aya_judge/aya3600_dals_vs_l35all_s362_gemma12b.json"
+ },
+ {
+  "run1": "<REPO_ROOT>/aya_saved/runs/fed_aya_20261029/fedit_poolEBlin175_lr1e-3_seed361/result.json",
+  "run2": "<REPO_ROOT>/aya_saved/runs/fed_aya_20261029/fedit_base_lr1e-3_seed361/result.json",
+  "name1": "DALS",
+  "name2": "FedIT",
+  "low_locales": "te-IN,ta-IN,am-ET,ml-IN",
+  "out": "<REPO_ROOT>/runs/boost/aya_judge/aya1k_dals_vs_fedit_s361_gemma12b.json"
+ },
+ {
+  "run1": "<REPO_ROOT>/aya_saved/runs/fed_aya_20261029/fedit_poolEBlin175_lr1e-3_seed362/result.json",
+  "run2": "<REPO_ROOT>/aya_saved/runs/fed_aya_20261029/fedit_base_lr1e-3_seed362/result.json",
+  "name1": "DALS",
+  "name2": "FedIT",
+  "low_locales": "te-IN,ta-IN,am-ET,ml-IN",
+  "out": "<REPO_ROOT>/runs/boost/aya_judge/aya1k_dals_vs_fedit_s362_gemma12b.json"
+ },
+ {
+  "run1": "<REPO_ROOT>/aya_saved/runs/fed_aya_20261029/fedit_lin175_lr1e-3_seed361/result.json",
+  "run2": "<REPO_ROOT>/aya_saved/runs/fed_aya_20261029/fedit_base_lr1e-3_seed361/result.json",
+  "name1": "DALS-steps",
+  "name2": "FedIT",
+  "low_locales": "te-IN,ta-IN,am-ET,ml-IN",
+  "out": "<REPO_ROOT>/runs/boost/aya_judge/aya1k_steps_vs_fedit_s361_gemma12b.json"
+ },
+ {
+  "run1": "<REPO_ROOT>/aya_saved/runs/fed_aya_20261029/fedit_poolXlin175_lr1e-3_seed361/result.json",
+  "run2": "<REPO_ROOT>/aya_saved/runs/fed_aya_20261029/fedit_base_lr1e-3_seed361/result.json",
+  "name1": "DALS-cross",
+  "name2": "FedIT",
+  "low_locales": "te-IN,ta-IN,am-ET,ml-IN",
+  "out": "<REPO_ROOT>/runs/boost/aya_judge/aya1k_cross_vs_fedit_s361_gemma12b.json"
+ }
+]

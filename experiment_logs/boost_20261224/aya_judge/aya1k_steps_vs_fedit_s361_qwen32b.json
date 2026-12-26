@@ -1,0 +1,8545 @@
+{
+ "judge": "Qwen3-32B",
+ "name1": "DALS-steps",
+ "name2": "FedIT",
+ "n_pairs": 1200,
+ "parse_fails": 26,
+ "position_consistency_pct": 60.42,
+ "all": {
+  "n": 1200,
+  "win1": 274,
+  "win2": 195,
+  "tie": 731,
+  "win1_rate": 22.83,
+  "win2_rate": 16.25,
+  "tie_rate": 60.92,
+  "win1_excl_tie": 58.42,
+  "net_margin_pct": 6.58,
+  "p_value": 0.0003068534855471242
+ },
+ "high": {
+  "n": 600,
+  "win1": 149,
+  "win2": 135,
+  "tie": 316,
+  "win1_rate": 24.83,
+  "win2_rate": 22.5,
+  "tie_rate": 52.67,
+  "win1_excl_tie": 52.46,
+  "net_margin_pct": 2.33,
+  "p_value": 0.44052008045022384
+ },
+ "low": {
+  "n": 600,
+  "win1": 125,
+  "win2": 60,
+  "tie": 415,
+  "win1_rate": 20.83,
+  "win2_rate": 10.0,
+  "tie_rate": 69.17,
+  "win1_excl_tie": 67.57,
+  "net_margin_pct": 10.83,
+  "p_value": 2.011688546443953e-06
+ },
+ "by_locale": {
+  "am-ET": {
+   "n": 150,
+   "win1": 63,
+   "win2": 15,
+   "tie": 72,
+   "win1_rate": 42.0,
+   "win2_rate": 10.0,
+   "tie_rate": 48.0,
+   "win1_excl_tie": 80.77,
+   "net_margin_pct": 32.0,
+   "p_value": 3.748661169432698e-08
+  },
+  "en-US": {
+   "n": 150,
+   "win1": 37,
+   "win2": 24,
+   "tie": 89,
+   "win1_rate": 24.67,
+   "win2_rate": 16.0,
+   "tie_rate": 59.33,
+   "win1_excl_tie": 60.66,
+   "net_margin_pct": 8.67,
+   "p_value": 0.12373144253809215
+  },
+  "es-ES": {
+   "n": 150,
+   "win1": 36,
+   "win2": 39,
+   "tie": 75,
+   "win1_rate": 24.0,
+   "win2_rate": 26.0,
+   "tie_rate": 50.0,
+   "win1_excl_tie": 48.0,
+   "net_margin_pct": -2.0,
+   "p_value": 0.8175538505509841
+  },
+  "ml-IN": {
+   "n": 150,
+   "win1": 18,
+   "win2": 11,
+   "tie": 121,
+   "win1_rate": 12.0,
+   "win2_rate": 7.33,
+   "tie_rate": 80.67,
+   "win1_excl_tie": 62.07,
+   "net_margin_pct": 4.67,
+   "p_value": 0.26493089646101
+  },
+  "pt-PT": {
+   "n": 150,
+   "win1": 36,
+   "win2": 33,
+   "tie": 81,
+   "win1_rate": 24.0,
+   "win2_rate": 22.0,
+   "tie_rate": 54.0,
+   "win1_excl_tie": 52.17,
+   "net_margin_pct": 2.0,
+   "p_value": 0.8099490529189248
+  },
+  "ta-IN": {
+   "n": 150,
+   "win1": 30,
+   "win2": 18,
+   "tie": 102,
+   "win1_rate": 20.0,
+   "win2_rate": 12.0,
+   "tie_rate": 68.0,
+   "win1_excl_tie": 62.5,
+   "net_margin_pct": 8.0,
+   "p_value": 0.11140289106101878
+  },
+  "te-IN": {
+   "n": 150,
+   "win1": 14,
+   "win2": 16,
+   "tie": 120,
+   "win1_rate": 9.33,
+   "win2_rate": 10.67,
+   "tie_rate": 80.0,
+   "win1_excl_tie": 46.67,
+   "net_margin_pct": -1.33,
+   "p_value": 0.8555355519056321
+  },
+  "zh-CN": {
+   "n": 150,
+   "win1": 40,
+   "win2": 39,
+   "tie": 71,
+   "win1_rate": 26.67,
+   "win2_rate": 26.0,
+   "tie_rate": 47.33,
+   "win1_excl_tie": 50.63,
+   "net_margin_pct": 0.67,
+   "p_value": 1.0
+  }
+ },
+ "seconds": 1216.8,
+ "records": [
+  {
+   "locale": "am-ET",
+   "id": 0,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 1,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 2,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 3,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 4,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 5,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 6,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 7,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 8,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 9,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 10,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 11,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 12,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 13,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 14,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 15,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 16,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 17,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 18,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 19,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 20,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 21,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 22,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 23,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 24,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 25,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 26,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 27,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 28,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 29,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 30,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 31,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 32,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 33,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 34,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 35,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 36,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 37,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 38,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 39,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 40,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 41,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 42,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 43,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 44,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 45,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 46,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 47,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 48,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 49,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 50,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 51,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 52,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 53,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 54,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 55,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 56,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 57,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 58,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 59,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 60,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 61,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 62,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 63,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 64,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 65,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 66,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 67,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 68,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 69,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 70,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 71,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 72,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 73,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 74,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 75,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 76,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 77,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 78,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 79,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 80,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 81,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 82,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 83,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 84,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 85,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 86,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 87,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 88,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 89,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 90,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 91,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 92,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 93,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 94,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 95,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 96,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 97,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 98,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 99,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 100,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 101,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 102,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 103,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 104,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 105,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 106,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 107,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 108,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 109,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 110,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 111,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 112,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 113,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 114,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 115,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 116,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 117,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 118,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 119,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 120,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 121,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 122,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 123,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 124,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 125,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 126,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 127,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "am-ET",
+   "id": 128,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 129,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 130,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 131,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 132,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 133,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 134,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 135,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 136,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 137,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 138,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 139,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 140,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 141,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 142,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 143,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 144,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 145,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "am-ET",
+   "id": 146,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 147,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 148,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "am-ET",
+   "id": 149,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 0,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 1,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 2,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 3,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 4,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 5,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 6,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 7,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 8,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 9,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 10,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 11,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 12,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 13,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 14,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 15,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 16,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 17,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 18,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 19,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 20,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 21,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 22,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 23,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 24,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 25,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 26,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 27,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 28,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 29,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 30,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 31,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 32,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 33,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 34,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 35,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 36,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 37,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 38,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 39,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 40,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 41,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 42,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 43,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 44,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 45,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 46,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 47,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 48,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 49,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 50,
+   "pass_ab": "TIE",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 51,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 52,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 53,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 54,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 55,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 56,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 57,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 58,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 59,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 60,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 61,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 62,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 63,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 64,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 65,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 66,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 67,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 68,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 69,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 70,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 71,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 72,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 73,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 74,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 75,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 76,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 77,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 78,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 79,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 80,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 81,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 82,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 83,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 84,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 85,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 86,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 87,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 88,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 89,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 90,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 91,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 92,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 93,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 94,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 95,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 96,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 97,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 98,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 99,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 100,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 101,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 102,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 103,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 104,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 105,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 106,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 107,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 108,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 109,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 110,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 111,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 112,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 113,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 114,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 115,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 116,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 117,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 118,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 119,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 120,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 121,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 122,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 123,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 124,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 125,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 126,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 127,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 128,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 129,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 130,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 131,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 132,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 133,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 134,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 135,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 136,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 137,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 138,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 139,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 140,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 141,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 142,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 143,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 144,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 145,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "en-US",
+   "id": 146,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 147,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "en-US",
+   "id": 148,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "en-US",
+   "id": 149,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 0,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 1,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 2,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 3,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 4,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 5,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 6,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 7,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 8,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 9,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 10,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 11,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 12,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 13,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 14,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 15,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 16,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 17,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 18,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 19,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 20,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 21,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 22,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 23,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 24,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 25,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 26,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 27,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 28,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 29,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 30,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 31,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 32,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 33,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 34,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 35,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 36,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 37,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 38,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 39,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 40,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 41,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 42,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 43,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 44,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 45,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 46,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 47,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 48,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 49,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 50,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 51,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 52,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 53,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 54,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 55,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 56,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 57,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 58,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 59,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 60,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 61,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 62,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 63,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 64,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 65,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 66,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 67,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 68,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 69,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 70,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 71,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 72,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 73,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 74,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 75,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 76,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 77,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 78,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 79,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 80,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 81,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 82,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 83,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 84,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 85,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 86,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 87,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 88,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 89,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 90,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 91,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 92,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 93,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 94,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 95,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 96,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 97,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 98,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 99,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 100,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 101,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 102,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 103,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 104,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 105,
+   "pass_ab": "A",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 106,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 107,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 108,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 109,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 110,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 111,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 112,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 113,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 114,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 115,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 116,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 117,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 118,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 119,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 120,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 121,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 122,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 123,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 124,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 125,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 126,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 127,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 128,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 129,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 130,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 131,
+   "pass_ab": "TIE",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 132,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 133,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 134,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 135,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 136,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 137,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 138,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 139,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 140,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 141,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 142,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 143,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 144,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 145,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "es-ES",
+   "id": 146,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 147,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "es-ES",
+   "id": 148,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "es-ES",
+   "id": 149,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 0,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 1,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 2,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 3,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 4,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 5,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 6,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 7,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 8,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 9,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 10,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 11,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 12,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 13,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 14,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 15,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 16,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 17,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 18,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 19,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 20,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 21,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 22,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 23,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 24,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 25,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 26,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 27,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 28,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 29,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 30,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 31,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 32,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 33,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 34,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 35,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 36,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 37,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 38,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 39,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 40,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 41,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 42,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 43,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 44,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 45,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 46,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 47,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 48,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 49,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 50,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 51,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 52,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 53,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 54,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 55,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 56,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 57,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 58,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 59,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 60,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 61,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 62,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 63,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 64,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 65,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 66,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 67,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 68,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 69,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 70,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 71,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 72,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 73,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 74,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 75,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 76,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 77,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 78,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 79,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 80,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 81,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 82,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 83,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 84,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 85,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 86,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 87,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 88,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 89,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 90,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 91,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 92,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 93,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 94,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 95,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 96,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 97,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 98,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 99,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 100,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 101,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 102,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 103,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 104,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 105,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 106,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 107,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 108,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 109,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 110,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 111,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 112,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 113,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 114,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 115,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 116,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 117,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 118,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 119,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 120,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 121,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 122,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 123,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 124,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 125,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 126,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 127,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 128,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 129,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 130,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 131,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 132,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 133,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 134,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 135,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 136,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 137,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 138,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 139,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 140,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 141,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 142,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 143,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 144,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 145,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 146,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 147,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 148,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ml-IN",
+   "id": 149,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 0,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 1,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 2,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 3,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 4,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 5,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 6,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 7,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 8,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 9,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 10,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 11,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 12,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 13,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 14,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 15,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 16,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 17,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 18,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 19,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 20,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 21,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 22,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 23,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 24,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 25,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 26,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 27,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 28,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 29,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 30,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 31,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 32,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 33,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 34,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 35,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 36,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 37,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 38,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 39,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 40,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 41,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 42,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 43,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 44,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 45,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 46,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 47,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 48,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 49,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 50,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 51,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 52,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 53,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 54,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 55,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 56,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 57,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 58,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 59,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 60,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 61,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 62,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 63,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 64,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 65,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 66,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 67,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 68,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 69,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 70,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 71,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 72,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 73,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 74,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 75,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 76,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 77,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 78,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 79,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 80,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 81,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 82,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 83,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 84,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 85,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 86,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 87,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 88,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 89,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 90,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 91,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 92,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 93,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 94,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 95,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 96,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 97,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 98,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 99,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 100,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 101,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 102,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 103,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 104,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 105,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 106,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 107,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 108,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 109,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 110,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 111,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 112,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 113,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 114,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 115,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 116,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 117,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 118,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 119,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 120,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 121,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 122,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 123,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 124,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 125,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 126,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 127,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 128,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 129,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 130,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 131,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 132,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 133,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 134,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 135,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 136,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 137,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 138,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 139,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 140,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 141,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 142,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 143,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 144,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 145,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 146,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 147,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 148,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "pt-PT",
+   "id": 149,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 0,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 1,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 2,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 3,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 4,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 5,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 6,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 7,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 8,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 9,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 10,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 11,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 12,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 13,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 14,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 15,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 16,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 17,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 18,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 19,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 20,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 21,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 22,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 23,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 24,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 25,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 26,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 27,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 28,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 29,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 30,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 31,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 32,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 33,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 34,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 35,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 36,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 37,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 38,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 39,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 40,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 41,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 42,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 43,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 44,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 45,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 46,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 47,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 48,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 49,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 50,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 51,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 52,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 53,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 54,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 55,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 56,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 57,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 58,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 59,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 60,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 61,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 62,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 63,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 64,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 65,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 66,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 67,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 68,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 69,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 70,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 71,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 72,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 73,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 74,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 75,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 76,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 77,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 78,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 79,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 80,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 81,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 82,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 83,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 84,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 85,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 86,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 87,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 88,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 89,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 90,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 91,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 92,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 93,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 94,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 95,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 96,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 97,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 98,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 99,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 100,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 101,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 102,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 103,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 104,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 105,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 106,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 107,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 108,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 109,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 110,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 111,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 112,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 113,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 114,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 115,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 116,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 117,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 118,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 119,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 120,
+   "pass_ab": "TIE",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 121,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 122,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 123,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 124,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 125,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 126,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 127,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 128,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 129,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 130,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 131,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 132,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 133,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 134,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 135,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 136,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 137,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 138,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 139,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 140,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 141,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 142,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 143,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 144,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 145,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 146,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 147,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 148,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "ta-IN",
+   "id": 149,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 0,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 1,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 2,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 3,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 4,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 5,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 6,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 7,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 8,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 9,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 10,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 11,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 12,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 13,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 14,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 15,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 16,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 17,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 18,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 19,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 20,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 21,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 22,
+   "pass_ab": "TIE",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 23,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 24,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 25,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 26,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 27,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 28,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 29,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 30,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 31,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 32,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 33,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 34,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 35,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 36,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 37,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 38,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 39,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 40,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 41,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 42,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 43,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 44,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 45,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 46,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 47,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 48,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 49,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 50,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 51,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 52,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 53,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 54,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 55,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 56,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 57,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 58,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 59,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 60,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 61,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 62,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 63,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 64,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 65,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 66,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 67,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 68,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 69,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 70,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 71,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 72,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 73,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 74,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 75,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 76,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 77,
+   "pass_ab": "TIE",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 78,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 79,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 80,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 81,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 82,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 83,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 84,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 85,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 86,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 87,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 88,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 89,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 90,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 91,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 92,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 93,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 94,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 95,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 96,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 97,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 98,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 99,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 100,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 101,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 102,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 103,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 104,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 105,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 106,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 107,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 108,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 109,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 110,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 111,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 112,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 113,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 114,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 115,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 116,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 117,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 118,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 119,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 120,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "te-IN",
+   "id": 121,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 122,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 123,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 124,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 125,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 126,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 127,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 128,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 129,
+   "pass_ab": "A",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 130,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 131,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 132,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 133,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 134,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 135,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 136,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 137,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 138,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 139,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 140,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 141,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 142,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 143,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 144,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 145,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "te-IN",
+   "id": 146,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 147,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 148,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "te-IN",
+   "id": 149,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 0,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 1,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 2,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 3,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 4,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 5,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 6,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 7,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 8,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 9,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 10,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 11,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 12,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 13,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 14,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 15,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 16,
+   "pass_ab": "TIE",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 17,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 18,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 19,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 20,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 21,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 22,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 23,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 24,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 25,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 26,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 27,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 28,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 29,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 30,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 31,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 32,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 33,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 34,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 35,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 36,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 37,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 38,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 39,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 40,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 41,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 42,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 43,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 44,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 45,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 46,
+   "pass_ab": "TIE",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 47,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 48,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 49,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 50,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 51,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 52,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 53,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 54,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 55,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 56,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 57,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 58,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 59,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 60,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 61,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 62,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 63,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 64,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 65,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 66,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 67,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 68,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 69,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 70,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 71,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 72,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 73,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 74,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 75,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 76,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 77,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 78,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 79,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 80,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 81,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 82,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 83,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 84,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 85,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 86,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 87,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 88,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 89,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 90,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 91,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 92,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 93,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 94,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 95,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 96,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 97,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 98,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 99,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 100,
+   "pass_ab": "TIE",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 101,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 102,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 103,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 104,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 105,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 106,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 107,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 108,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 109,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 110,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 111,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 112,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 113,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 114,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 115,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 116,
+   "pass_ab": "B",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 117,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 118,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 119,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 120,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 121,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 122,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 123,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 124,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 125,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 126,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 127,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 128,
+   "pass_ab": "TIE",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 129,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 130,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 131,
+   "pass_ab": "A",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 132,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 133,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 134,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 135,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 136,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 137,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 138,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 139,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 140,
+   "pass_ab": "B",
+   "pass_ba": "A",
+   "final": "WIN2"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 141,
+   "pass_ab": "B",
+   "pass_ba": "B",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 142,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 143,
+   "pass_ab": "A",
+   "pass_ba": "A",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 144,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 145,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 146,
+   "pass_ab": "TIE",
+   "pass_ba": "TIE",
+   "final": "TIE"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 147,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 148,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  },
+  {
+   "locale": "zh-CN",
+   "id": 149,
+   "pass_ab": "A",
+   "pass_ba": "B",
+   "final": "WIN1"
+  }
+ ]
+}

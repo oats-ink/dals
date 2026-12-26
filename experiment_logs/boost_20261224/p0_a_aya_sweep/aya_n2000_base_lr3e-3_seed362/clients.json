@@ -1,0 +1,146 @@
+[
+ {
+  "client": 0,
+  "locale": "en-US",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 1,
+  "locale": "en-US",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 2,
+  "locale": "ja-JP",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ja-JP": 1.0
+  }
+ },
+ {
+  "client": 3,
+  "locale": "ja-JP",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ja-JP": 1.0
+  }
+ },
+ {
+  "client": 4,
+  "locale": "pt-PT",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "pt-PT": 1.0
+  }
+ },
+ {
+  "client": 5,
+  "locale": "pt-PT",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "pt-PT": 1.0
+  }
+ },
+ {
+  "client": 6,
+  "locale": "vi-VN",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "vi-VN": 1.0
+  }
+ },
+ {
+  "client": 7,
+  "locale": "vi-VN",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "vi-VN": 1.0
+  }
+ },
+ {
+  "client": 8,
+  "locale": "ms-MY",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ms-MY": 1.0
+  }
+ },
+ {
+  "client": 9,
+  "locale": "ms-MY",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ms-MY": 1.0
+  }
+ },
+ {
+  "client": 10,
+  "locale": "tr-TR",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "tr-TR": 1.0
+  }
+ },
+ {
+  "client": 11,
+  "locale": "tr-TR",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "tr-TR": 1.0
+  }
+ },
+ {
+  "client": 12,
+  "locale": "te-IN",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "te-IN": 1.0
+  }
+ },
+ {
+  "client": 13,
+  "locale": "te-IN",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "te-IN": 1.0
+  }
+ },
+ {
+  "client": 14,
+  "locale": "ta-IN",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ta-IN": 1.0
+  }
+ },
+ {
+  "client": 15,
+  "locale": "ta-IN",
+  "examples": 1000,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ta-IN": 1.0
+  }
+ }
+]
