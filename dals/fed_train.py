@@ -206,7 +206,7 @@ def main() -> None:
     ap.add_argument("--data-dir", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--arm", choices=["random", "focus", "gradenergy", "fedit"], required=True)
-    ap.add_argument("--task", choices=["massive", "xlsum", "aya", "wikiann"], default="massive",
+    ap.add_argument("--task", choices=["massive", "xlsum", "aya", "wikiann", "tydiqa"], default="massive",
                     help="xlsum: one-sentence summarization (xlsum_task.py), --data-dir points at the XL-Sum root; "
                          "aya: instruction tuning on the Aya Dataset (aya_task.py), --data-dir at its snapshot")
     ap.add_argument("--locales", default="en-US,de-DE,sw-KE,th-TH")
@@ -344,6 +344,9 @@ def main() -> None:
     elif args.task == "wikiann":
         from dals.tasks import wikiann as wikiann_task
         load, encode, evaluate, prompt = wikiann_task.load, wikiann_task.encode, wikiann_task.evaluate, wikiann_task.prompt
+    elif args.task == "tydiqa":  # --data-dir at the output of scripts/prepare_tydiqa.py
+        from dals.tasks import tydiqa as tydiqa_task
+        load, encode, evaluate, prompt = tydiqa_task.load, tydiqa_task.encode, tydiqa_task.evaluate, tydiqa_task.prompt
     (out / "config.json").write_text(json.dumps(vars(args), indent=1))
     random.seed(args.seed)
     np.random.seed(args.seed)

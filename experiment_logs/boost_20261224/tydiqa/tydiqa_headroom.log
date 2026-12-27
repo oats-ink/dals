@@ -1,0 +1,8 @@
+[2026-12-27 00:03:46] === TyDi QA GoldP, stage headroom: 3 run(s), 2 in parallel ===
+[2026-12-27 00:03:46] START: fedit_r100_lr3e-3_seed361
+[2026-12-27 00:03:46] START: fedit_base_lr3e-3_seed361
+[2026-12-27 01:38:15] DONE [OK] (94.5m): fedit_base_lr3e-3_seed361
+[2026-12-27 01:38:15] START: fedit_base_lr1e-3_seed361
+[2026-12-27 03:07:10] DONE [OK] (183.4m): fedit_r100_lr3e-3_seed361
+[2026-12-27 03:09:40] DONE [OK] (91.4m): fedit_base_lr1e-3_seed361
+[2026-12-27 03:09:40] === stage headroom complete; summarize with: python scripts/summarize_tydiqa.py ===

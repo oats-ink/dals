@@ -132,3 +132,29 @@ def test_make_paper_assets_end_to_end():
         assert "sig.tex" in out["tables"]
         assert (tmp_path / "figures" / "steps.pdf").exists()
         assert (tmp_path / "figures" / "rounds.pdf").exists()
+
+
+def test_tydiqa_squad_f1():
+    """TyDi QA GoldP scoring follows SQuAD v1.1: normalized token F1 and exact match."""
+    from dals.tasks.tydiqa import exact_match, normalize_answer, token_f1
+
+    assert normalize_answer("The  Eiffel Tower!") == "eiffel tower"
+    assert exact_match("eiffel tower", "The Eiffel Tower.")
+    assert math.isclose(token_f1("the tower in Paris", "Eiffel Tower"), 0.4)
+    assert token_f1("", "Nairobi") == 0.0
+
+
+def test_tydiqa_cut_keeps_only_answers_inside():
+    """prepare_tydiqa.py keeps a question only if its answer ends inside the first k passage tokens."""
+    spec = importlib.util.spec_from_file_location("prepare_tydiqa", REPO / "scripts" / "prepare_tydiqa.py")
+    prep = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(prep)
+    context = "Nairobi ni mji mkuu wa Kenya."
+    offsets = [(0, 7), (7, 10), (10, 14), (14, 19), (19, 22), (22, 28), (28, 29)]
+    cut = prep.cut_position(context, offsets, 3)
+    assert context[:cut] == "Nairobi ni mji"
+    assert prep.answer_inside(context, ["Nairobi"], [0], cut) == ["Nairobi"]
+    assert prep.answer_inside(context, ["Kenya"], [23], cut) == []
+    assert prep.answer_inside(context, ["Nairobi"], [5], cut) == ["Nairobi"]  # wrong offset: falls back to find()
+    assert prep.cut_position(context, offsets, 10) == len(context)
+    assert prep.language_of("swahili-123-0") == "swahili"

@@ -1,0 +1,164 @@
+[
+ {
+  "client": 0,
+  "locale": "ar-SA",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ar-SA": 1.0
+  }
+ },
+ {
+  "client": 1,
+  "locale": "ar-SA",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ar-SA": 1.0
+  }
+ },
+ {
+  "client": 2,
+  "locale": "bn-BD",
+  "examples": 978,
+  "coverage_factor": 1.0,
+  "mix": {
+   "bn-BD": 1.0
+  }
+ },
+ {
+  "client": 3,
+  "locale": "bn-BD",
+  "examples": 978,
+  "coverage_factor": 1.0,
+  "mix": {
+   "bn-BD": 1.0
+  }
+ },
+ {
+  "client": 4,
+  "locale": "en-US",
+  "examples": 1814,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 5,
+  "locale": "en-US",
+  "examples": 1814,
+  "coverage_factor": 1.0,
+  "mix": {
+   "en-US": 1.0
+  }
+ },
+ {
+  "client": 6,
+  "locale": "fi-FI",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "fi-FI": 1.0
+  }
+ },
+ {
+  "client": 7,
+  "locale": "fi-FI",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "fi-FI": 1.0
+  }
+ },
+ {
+  "client": 8,
+  "locale": "id-ID",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 9,
+  "locale": "id-ID",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "id-ID": 1.0
+  }
+ },
+ {
+  "client": 10,
+  "locale": "ko-KR",
+  "examples": 769,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ko-KR": 1.0
+  }
+ },
+ {
+  "client": 11,
+  "locale": "ko-KR",
+  "examples": 768,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ko-KR": 1.0
+  }
+ },
+ {
+  "client": 12,
+  "locale": "ru-RU",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ru-RU": 1.0
+  }
+ },
+ {
+  "client": 13,
+  "locale": "ru-RU",
+  "examples": 2500,
+  "coverage_factor": 1.0,
+  "mix": {
+   "ru-RU": 1.0
+  }
+ },
+ {
+  "client": 14,
+  "locale": "sw-KE",
+  "examples": 1328,
+  "coverage_factor": 1.0,
+  "mix": {
+   "sw-KE": 1.0
+  }
+ },
+ {
+  "client": 15,
+  "locale": "sw-KE",
+  "examples": 1328,
+  "coverage_factor": 1.0,
+  "mix": {
+   "sw-KE": 1.0
+  }
+ },
+ {
+  "client": 16,
+  "locale": "te-IN",
+  "examples": 2047,
+  "coverage_factor": 1.0,
+  "mix": {
+   "te-IN": 1.0
+  }
+ },
+ {
+  "client": 17,
+  "locale": "te-IN",
+  "examples": 2047,
+  "coverage_factor": 1.0,
+  "mix": {
+   "te-IN": 1.0
+  }
+ }
+]

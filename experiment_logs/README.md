@@ -12,6 +12,8 @@ This directory archives sanitized raw training and evaluation logs collected dir
   - `p1_b_cap_tab6/`: Upper-capped step allocation ($s_{\max} \in \{40, 45\}$) and full 3-seed Table 6 residual ablations.
   - `p1_a_wikiann7b/`: `Qwen2.5-7B` cross-task validation on WikiANN (5 methods × 2 seeds + dual learning rates).
   - `wave7_polish/`: `MASSIVE-16` `Residuals + two-level (54/20)` (3 seeds), `WikiANN 1.5B` auto-guard (2 seeds), and independent small-shard `MASSIVE-500` auto-guard (2 seeds).
+  - `tier16/`: `MASSIVE-16` model-independent resource-tier allocation control (`5 - Joshi class`, 3 seeds).
+  - `tydiqa/`: Non-parallel TyDi QA GoldP headroom probe (9 languages, 448-token passages, 50 vs. 100 rounds + smoke test).
 - `probes/`: Raw stdout logs from the parallel-sentence distance probes (`massive_lang_proxy`, `flores_proxy`) and cross-lingual representation alignment evaluations.
 - `<stage>/<run>/`:
   - `log.jsonl`: Per-round training loss, learning rate, cumulative upload/download bytes, online estimated James–Stein shrinkage $\lambda_\ell$ (`pool_lambda`), and periodic dev evaluations.

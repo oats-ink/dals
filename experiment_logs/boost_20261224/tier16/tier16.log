@@ -1,0 +1,11 @@
+[2026-12-27 03:27:44] local steps per round     zh   en   ja   ru   fr   id   th   de   hi   fi   ta   sw   mn   my   cy   am
+[2026-12-27 03:27:44]   coverage distance       20   20   20   20   21   21   22   26   30   38   43   53   53   56   57   60  sum 560
+[2026-12-27 03:27:44]   resource tier           20   20   20   20   20   33   33   20   20   20   33   50   67   67   67   50  sum 560
+[2026-12-27 03:27:44] === resource-tier control, MASSIVE-16: 3 run(s), 2 in parallel ===
+[2026-12-27 03:27:44] START: fedit_poolEBtier175_seed361
+[2026-12-27 03:27:44] START: fedit_poolEBtier175_seed362
+[2026-12-27 05:10:38] DONE [OK] (102.9m): fedit_poolEBtier175_seed361
+[2026-12-27 05:10:38] START: fedit_poolEBtier175_seed363
+[2026-12-27 05:14:03] DONE [OK] (106.3m): fedit_poolEBtier175_seed362
+[2026-12-27 06:15:04] DONE [OK] (64.4m): fedit_poolEBtier175_seed363
+[2026-12-27 06:15:04] === done; summarize with: python scripts/summarize_tier_alloc.py ===

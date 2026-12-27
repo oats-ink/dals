@@ -1,0 +1,16 @@
+CMD: /opt/miniconda3/bin/python -m dals.fed_train --model models/Qwen2.5-1.5B --data-dir data/tydiqa --task tydiqa --locales ar-SA,bn-BD,en-US,fi-FI,id-ID,ko-KR,ru-RU,sw-KE,te-IN --clients-per-locale 2 --sample 6 --rounds 100 --local-steps 20 --batch-size 16 --micro-batch 8 --lr 3e-3 --max-length 576 --rank 8 --alpha 16 --dev-per-locale 64 --train-per-locale 5000 --test-per-locale 500 --eval-every 25 --eval-batch 64 --max-new-tokens 48 --proxies results/proxies_1p5b.jsonl --arm fedit --seed 361 --out <REPO_ROOT>/runs/tydiqa/fedit_r100_lr3e-3_seed361
+
+<REPO_ROOT>/dals/fed_train.py:365: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  train = train.groupby("locale", group_keys=False).apply(
+<REPO_ROOT>/dals/fed_train.py:369: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  .apply(lambda g: g.sample(n=min(args.dev_per_locale, len(g)), random_state=20261028))
+<REPO_ROOT>/dals/fed_train.py:373: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  test = test.groupby("locale", group_keys=False).apply(
+`torch_dtype` is deprecated! Use `dtype` instead!
+2026-12-27 00:03:50.881736: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-27 00:03:50.937668: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-27 00:03:52.079565: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+{"event": "training_start", "clients": 18, "numel": 1089536, "k_up": 1089536, "time": "00:04:10"}
+{"arm": "fedit", "lr": 0.003, "dev": 0.7814890968454515, "test": 0.804442836174085}
+[W1227 03:07:09.448865472 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
